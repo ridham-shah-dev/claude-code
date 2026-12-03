@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="app-audit logo">
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#171221"/>
+  <rect x="20" y="20" width="472" height="472" rx="108" fill="none" stroke="#4A3D63" stroke-width="8"/>
+  <g fill="none" stroke="#F6F1FA" stroke-width="34" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M110 176v-34a32 32 0 0 1 32-32h34"/>
+    <path d="M336 110h34a32 32 0 0 1 32 32v34"/>
+    <path d="M402 336v34a32 32 0 0 1-32 32h-34"/>
+    <path d="M176 402h-34a32 32 0 0 1-32-32v-34"/>
+  </g>
+  <path d="M170 262l62 62 112-128" fill="none" stroke="#FF4D8D" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

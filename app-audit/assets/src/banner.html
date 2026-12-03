@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="brand.css">
+<style>
+body { width:1600px; height:560px; }
+.left { position:absolute; left:80px; top:52px; width:780px; }
+.brand { display:flex; align-items:center; gap:18px; }
+.brand img { width:76px; height:76px; }
+.brand span { font-size:30px; }
+h1 { font-size:77px; line-height:1.08; margin-top:34px; }
+.sub { font-size:26px; line-height:1.4; color:var(--muted); margin-top:22px; width:700px; }
+.chips { display:flex; gap:12px; margin-top:30px; }
+.card { left:896px; top:56px; width:626px; height:448px; }
+.row { grid-template-columns:92px 1fr 138px; gap:16px; height:62px; }
+.row .f { text-align:right; }
+.total { display:flex; gap:28px; padding:20px 26px; font-size:19px; color:var(--muted); }
+.total b { color:var(--ink); font-size:24px; margin-right:6px; }
+</style></head><body>
+<div class="left">
+  <div class="brand"><img src="logo.svg" alt=""><span class="mono">app-audit</span></div>
+  <h1>Find the bug.<br><span class="hl">Prove</span> the fix.</h1>
+  <p class="sub">Clicks your app on desktop and phone, checks security, fixes the worst problems and re-tests them.</p>
+  <div class="chips">
+    <span class="chip">1440px + 390px</span>
+    <span class="chip">44 checks</span>
+    <span class="chip">file:line + fix</span>
+  </div>
+</div>
+<div class="card">
+  <div class="hd"><b class="mono">AUDIT.md</b><span>sample app in this repo</span></div>
+  <div class="row"><span class="sev crit mono">critical</span><span class="t">SQL injection in login</span><span class="f mono">app.py:61</span></div>
+  <div class="row"><span class="sev crit mono">critical</span><span class="t">Secrets in code</span><span class="f mono">app.py:12</span></div>
+  <div class="row"><span class="sev mono">high</span><span class="t">XSS in search and notes</span><span class="f mono">note.html:4</span></div>
+  <div class="row"><span class="sev mono">high</span><span class="t">Any user can read any note</span><span class="f mono">app.py:100</span></div>
+  <div class="row"><span class="sev mono">high</span><span class="t">No CSRF protection</span><span class="f mono">app.py:55</span></div>
+  <div class="total"><span><b>18</b>found</span><span><b class="hl">15</b>fixed</span><span><b>3</b>still open</span></div>
+</div>
+</body></html>
