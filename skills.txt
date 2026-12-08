@@ -1,0 +1,7 @@
+# name|folder to copy (from the repo root)|install name|note
+app-audit|skills/app-audit/.claude/skills/app-audit|app-audit|
+10k-websites|skills/10k-websites|10k-websites|
+premium-3d-spec-ad|skills/premium-3d-spec-ad/skills/premium-3d-spec-ad|premium-3d-spec-ad|
+vote-loop-3d|skills/3d-vote-loop-series-skill/skill/vote-loop-series|vote-loop-series|
+vote-loop-2d|skills/2d-vote-loop-series-skill/skills/vote-loop-series|vote-loop-series|same install name as vote-loop-3d
+3d-animator|skills/3d-animator|3d-animator|
