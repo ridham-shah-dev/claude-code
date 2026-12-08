@@ -1,0 +1,16 @@
+{
+  "name": "spec-ad-director",
+  "owner": {
+    "name": "YOUR_NAME"
+  },
+  "metadata": {
+    "description": "Premium 3D Spec-Ad Director: one product name in, a researched, voiced and scored spec ad out."
+  },
+  "plugins": [
+    {
+      "name": "premium-3d-spec-ad",
+      "source": "./",
+      "description": "Researches a product, writes a full production brief, and builds a 20-30 s spec ad (3D or flat motion design) with voice, music, sound and QA."
+    }
+  ]
+}

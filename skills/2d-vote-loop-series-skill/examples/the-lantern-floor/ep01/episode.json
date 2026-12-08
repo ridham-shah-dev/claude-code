@@ -1,0 +1,177 @@
+{
+  "series": "THE LANTERN FLOOR",
+  "episode": 1,
+  "previous_vote_winner": null,
+  "ticking_number": "YOUR LANTERN %, 100 -> 59",
+  "ticks": [
+    [
+      0.0,
+      100
+    ],
+    [
+      11.6,
+      91
+    ],
+    [
+      19.8,
+      74
+    ],
+    [
+      30.0,
+      59
+    ]
+  ],
+  "lines": [
+    {
+      "t": 0.0,
+      "voice": "You wake, your lantern swings.",
+      "caption": "YOU WAKE.",
+      "red": "WAKE",
+      "shot": "closeup",
+      "event": "Juno's face close, looking into the lens, your lantern swinging between you"
+    },
+    {
+      "t": 2.2,
+      "voice": "She catches it, Player twelve.",
+      "caption": "PLAYER 12",
+      "yellow": "12",
+      "shot": "closeup",
+      "event": "JUNO CHOICE 1: she catches the lantern and steadies it"
+    },
+    {
+      "t": 4.4,
+      "voice": "One hundred doors, one hundred lanterns.",
+      "caption": "100 DOORS",
+      "yellow": "100",
+      "shot": "wide",
+      "event": "wide: the hall, 100 doors, a lantern over each, crowd of silhouettes"
+    },
+    {
+      "t": 7.0,
+      "voice": "The last door, far away.",
+      "caption": "THE LAST DOOR",
+      "yellow": "LAST",
+      "shot": "wide",
+      "event": "slow push down the hall to the far door"
+    },
+    {
+      "t": 9.4,
+      "voice": "Reach it, or owe forever.",
+      "caption": "OR OWE FOREVER",
+      "red": "FOREVER",
+      "shot": "voice",
+      "event": "the Voice: empty dark ceiling, dust drifting, the low hum swells"
+    },
+    {
+      "t": 11.6,
+      "voice": "Your flame shrinks, ninety-one.",
+      "caption": "91%",
+      "yellow": "91",
+      "shot": "prop",
+      "event": "JUNO CHOICE 2: lantern close-up, she cups her hand around your flame"
+    },
+    {
+      "t": 13.4,
+      "voice": "Every flame dims.",
+      "caption": "EVERY FLAME DIMS",
+      "shot": "crowd",
+      "event": "rear shot over the crowd; at 14.0 Player 88 smiles in the dark for 1 s, his lantern full"
+    },
+    {
+      "t": 15.2,
+      "voice": "Juno pulls you forward.",
+      "caption": "FORWARD",
+      "shot": "rear",
+      "event": "JUNO CHOICE 3: she grabs your sleeve and pulls you into the crowd"
+    },
+    {
+      "t": 17.2,
+      "voice": "Zero three waves you past.",
+      "caption": "PLAYER 03",
+      "yellow": "03",
+      "shot": "rear",
+      "event": "big calm silhouette steps aside, arm out, holding the crowd back"
+    },
+    {
+      "t": 19.8,
+      "voice": "Seventy-four, faster.",
+      "caption": "74%",
+      "red": "74",
+      "shot": "prop",
+      "event": "lantern close-up shaking as you walk, flame smaller"
+    },
+    {
+      "t": 22.0,
+      "voice": "Across the hall, a flame dies.",
+      "caption": "A FLAME DIES",
+      "red": "DIES",
+      "shot": "spectacle",
+      "event": "SPECTACLE: full-frame wide, one far lantern gutters and goes black"
+    },
+    {
+      "t": 24.0,
+      "voice": "Every grey cloak turns.",
+      "caption": "THEY TURN",
+      "red": "TURN",
+      "shot": "spectacle",
+      "event": "every Lamplighter turns at once; then 25.5-27.0 total silence"
+    },
+    {
+      "t": 27.0,
+      "voice": "Her flame's almost out.",
+      "caption": "HER FLAME",
+      "red": "HER",
+      "shot": "twoshot",
+      "event": "JUNO CHOICE 4: she hides her tiny lantern behind her back"
+    },
+    {
+      "t": 28.6,
+      "voice": "Eighty-eight walks away.",
+      "caption": "PLAYER 88",
+      "yellow": "88",
+      "shot": "crowd",
+      "event": "88 walks toward a side door, lantern still full, smile back over his shoulder"
+    }
+  ],
+  "stamp": null,
+  "wide_shot_t": 4.4,
+  "spectacle": {
+    "t": 22.0,
+    "duration": 3.5
+  },
+  "clue": {
+    "t": 14.0,
+    "what": "Player 88 smiling in the dark, his lantern at full while every other one dims, about one second"
+  },
+  "vote": {
+    "t": 30.0,
+    "spoken": "Share your flame, run for the last door, or follow eighty-eight? Comment one, two or three.",
+    "caption": "WHAT DO YOU DO?",
+    "options": [
+      {
+        "n": 1,
+        "verb": "SHARE YOUR FLAME",
+        "tag": "SHE'LL FREEZE",
+        "pulls_on": "protection",
+        "next_opens": "Stamp MOST OF YOU SAID -> SHARE. Your wick touches Juno's. Her flame jumps, yours drops 59 -> 41%. The footsteps stop. One Lamplighter turns its blank hood toward you two."
+      },
+      {
+        "n": 2,
+        "verb": "RUN",
+        "tag": "60 STEPS LEFT",
+        "pulls_on": "escape",
+        "next_opens": "Stamp MOST OF YOU SAID -> RUN. Mid-sprint, steps counting 60 -> 59 -> 58. Juno's tiny flame trails behind you. At 40 steps she stumbles."
+      },
+      {
+        "n": 3,
+        "verb": "FOLLOW 88",
+        "tag": "HE KNOWS A WAY",
+        "pulls_on": "curiosity",
+        "next_opens": "Stamp MOST OF YOU SAID -> FOLLOW. You and Juno slip through a side door after 88. His lantern: 100%. Yours keeps falling. Without turning he says: You're late, forty-seven."
+      }
+    ]
+  },
+  "juno_choices": 4,
+  "last_frame": "rear two-shot: you and Juno facing the long hall, Lamplighter footsteps approaching, cut on the last frame",
+  "end": 36.5
+}

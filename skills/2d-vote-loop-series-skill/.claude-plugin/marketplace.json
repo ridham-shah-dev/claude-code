@@ -1,0 +1,11 @@
+{
+  "name": "2d-vote-loop-series-skill",
+  "owner": { "name": "YOUR-GITHUB-USERNAME" },
+  "plugins": [
+    {
+      "name": "vote-loop-series",
+      "source": "./",
+      "description": "Make vertical story episodes that end on a viewer vote. Drawn in code, rendered with ffmpeg."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Spec Ad Director pipeline</title>
+<style>
+@font-face{font-family:Inter;src:url(../fonts/inter-500.woff2) format('woff2');font-weight:500}
+@font-face{font-family:Inter;src:url(../fonts/inter-600.woff2) format('woff2');font-weight:600}
+@font-face{font-family:Inter;src:url(../fonts/inter-700.woff2) format('woff2');font-weight:700}
+*{box-sizing:border-box;margin:0}
+body{width:1600px;height:520px;background:#141416;font-family:Inter,sans-serif;color:#fff;padding:48px 56px;position:relative;overflow:hidden}
+h2{font-weight:700;font-size:30px;letter-spacing:-.01em}
+h2 span{color:#3566F0}
+.sub{color:#a9a9b2;font-weight:500;font-size:17px;margin-top:8px}
+.row{display:grid;grid-template-columns:repeat(8,1fr);gap:14px;margin-top:44px;position:relative}
+.line{position:absolute;left:30px;right:calc((100% + 14px) / 8 - 44px);top:27px;height:4px;border-radius:2px;background:linear-gradient(90deg,#3566F0,#5b86ff);box-shadow:0 0 16px rgba(53,102,240,.6)}
+.step{position:relative}
+.dot{width:58px;height:58px;border-radius:50%;background:#232327;border:3px solid #3566F0;display:grid;place-items:center;font-weight:700;font-size:21px;position:relative;z-index:2;box-shadow:0 0 0 6px #141416}
+.step.gate .dot{background:#3566F0}
+.t{font-weight:700;font-size:19px;margin-top:18px}
+.d{color:#a9a9b2;font-weight:500;font-size:14.5px;line-height:1.4;margin-top:8px}
+.badge{display:inline-block;margin-top:10px;font-weight:600;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#9fb6ff;background:rgba(53,102,240,.16);border:1px solid rgba(53,102,240,.4);padding:4px 8px;border-radius:6px}
+.foot{position:absolute;left:56px;bottom:34px;color:#7c7c86;font-weight:500;font-size:14px}
+</style></head><body>
+<h2>From a product name to a <span>finished spec ad</span></h2>
+<div class="sub">Every step leaves a file behind. Filled circles are approval gates (skippable when you are away).</div>
+<div class="row"><div class="line"></div>
+  <div class="step"><div class="dot">1</div><div class="t">Research</div><div class="d">Real logo, hex colors, UI strings, features. Every fact tagged VERIFIED or ASSUMED.</div></div>
+  <div class="step"><div class="dot">2</div><div class="t">Concept</div><div class="d">3 ideas scored on 6 criteria. The thread, the twist that builds the logo.</div></div>
+  <div class="step"><div class="dot">3</div><div class="t">Master prompt</div><div class="d">Timecoded script, look, voice, music, brand rules, QA system.</div></div>
+  <div class="step gate"><div class="dot">4</div><div class="t">Voice + timing</div><div class="d">Word-aligned voice drives one timing.json for picture and sound.</div><span class="badge">gate</span></div>
+  <div class="step gate"><div class="dot">5</div><div class="t">Animatic</div><div class="d">Grey blockout, full camera path, logo-registration proof.</div><span class="badge">gate</span></div>
+  <div class="step gate"><div class="dot">6</div><div class="t">Look dev</div><div class="d">Final-quality key frames plus a lit preview and contact sheet.</div><span class="badge">gate</span></div>
+  <div class="step"><div class="dot">7</div><div class="t">Build</div><div class="d">Deterministic frames, motion blur, original music and SFX, -14 LUFS mix.</div></div>
+  <div class="step"><div class="dot">8</div><div class="t">QA + deliver</div><div class="d">Freeze, flash, seam, sync, loudness checks. Master, stems, report.</div></div>
+</div>
+<div class="foot">Engines: three.js (3D) or Canvas 2D (flat motion design), rendered frame by frame in headless Chromium, encoded with ffmpeg.</div>
+</body></html>

@@ -1,0 +1,12 @@
+{
+  "name": "premium-3d-spec-ad",
+  "version": "1.0.0",
+  "description": "Give a product or app name; it researches the product, finds the real logo, UI strings and colors, and writes (and builds) a premium 3D spec-ad with hook, animation, voice, music and sound.",
+  "author": {
+    "name": "YOUR_NAME"
+  },
+  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/premium-3d-spec-ad",
+  "repository": "https://github.com/YOUR_GITHUB_USERNAME/premium-3d-spec-ad",
+  "license": "MIT",
+  "keywords": ["claude-code", "skill", "spec-ad", "motion-design", "three.js", "video", "advertising", "elevenlabs"]
+}

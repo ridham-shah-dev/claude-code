@@ -1,0 +1,14 @@
+2D Vote Loop Series Skill
+Licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+Full legal text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+You may share and adapt this material for non-commercial purposes, as long as you give
+appropriate credit, link to the licence and say if you changed anything.
+
+Why non-commercial: the story rules in skills/vote-loop-series/references/rules.md are
+condensed from "The Vote Loop Playbook" by Arc Lab (arclabstudios.com), which is published
+under CC BY-NC 4.0. This repository keeps that licence and that credit.
+
+Third-party parts keep their own licences:
+- Anton font (examples/*/ep01/fonts/Anton-Regular.ttf): SIL Open Font License 1.1, see OFL.txt next to it.
+- three.js is not included; the 3D look installs it with npm (MIT licence).

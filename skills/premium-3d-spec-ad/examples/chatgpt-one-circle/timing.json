@@ -1,0 +1,1634 @@
+{
+ "version": 1,
+ "units": "seconds",
+ "fps_master": 60,
+ "fps_draft": 30,
+ "film_end": 28.0,
+ "end_card": [
+  28.0,
+  30.0
+ ],
+ "total": 30.0,
+ "voice": {
+  "file": "voice/voice.mp3",
+  "offset": 0.0,
+  "end": 26.91,
+  "rule": "never stretched, never cut; image follows voice"
+ },
+ "rehooks": [
+  {
+   "id": "REHOOK_1",
+   "t": 9.92
+  },
+  {
+   "id": "REHOOK_2",
+   "t": 19.75
+  }
+ ],
+ "loop": "last frame (composer, no badge) == frame 0 minus the badge; badge springs in by 0.25 s",
+ "geometry": {
+  "loop_radius_m": 6.0,
+  "logo_px_to_m": 0.024742,
+  "logo_world_size_m": 23.753,
+  "logo_center_xz": [
+   0,
+   0
+  ],
+  "screen_up": "-z",
+  "lobes_deg": [
+   102,
+   41,
+   341,
+   282,
+   221,
+   161
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 2.11,
+   "vo": "Forty-seven tabs open,",
+   "note": "first frame = 'Ask anything' bar + 47-tabs badge, moving by 0.3 s"
+  },
+  {
+   "id": "premise",
+   "start": 2.11,
+   "end": 7.71,
+   "vo": "and the last thing this box does is the reason you'll close every one, so stay to the end,",
+   "note": "crash-back into the tab canyon; six empty pads tease the ending"
+  },
+  {
+   "id": "trigger",
+   "start": 7.71,
+   "end": 10.32,
+   "vo": "because first, you just ask anything,",
+   "note": "send press; shockwave; 0.3 s hush; RE-HOOK 1"
+  },
+  {
+   "id": "search",
+   "start": 10.32,
+   "end": 11.67,
+   "vo": "and it searches the web,",
+   "note": "Web search"
+  },
+  {
+   "id": "image",
+   "start": 11.67,
+   "end": 13.55,
+   "vo": "draws what you can't explain,",
+   "note": "Create image"
+  },
+  {
+   "id": "report",
+   "start": 13.55,
+   "end": 16.05,
+   "vo": "writes the whole report while you get coffee,",
+   "note": "Deep research"
+  },
+  {
+   "id": "voice",
+   "start": 16.05,
+   "end": 17.58,
+   "vo": "talks it through out loud,",
+   "note": "voice"
+  },
+  {
+   "id": "study",
+   "start": 17.58,
+   "end": 19.75,
+   "vo": "teaches it back until it sticks,",
+   "note": "Study mode"
+  },
+  {
+   "id": "memory",
+   "start": 19.75,
+   "end": 24.8,
+   "vo": "and finally, it remembers all of it, so tomorrow you don't start from zero,",
+   "note": "BIGGEST scene: Projects + memory; RE-HOOK 2; counter hits 0"
+  },
+  {
+   "id": "lockup",
+   "start": 24.8,
+   "end": 28.0,
+   "vo": "ChatGPT, ask anything.",
+   "note": "top-down: six loops = logo grid; official logo resolves; tagline"
+  },
+  {
+   "id": "endcard",
+   "start": 28.0,
+   "end": 30.0,
+   "vo": "",
+   "note": "signature + disclaimer, then loop dive back into frame 0"
+  }
+ ],
+ "counter": [
+  {
+   "t": 0.0,
+   "land": 0.25,
+   "from": null,
+   "to": 47,
+   "word": "(frame 0)"
+  },
+  {
+   "t": 11.67,
+   "land": 11.89,
+   "from": 47,
+   "to": 38,
+   "word": "draws"
+  },
+  {
+   "t": 13.55,
+   "land": 13.77,
+   "from": 38,
+   "to": 29,
+   "word": "writes"
+  },
+  {
+   "t": 16.05,
+   "land": 16.27,
+   "from": 29,
+   "to": 19,
+   "word": "talks"
+  },
+  {
+   "t": 17.58,
+   "land": 17.8,
+   "from": 19,
+   "to": 9,
+   "word": "teaches"
+  },
+  {
+   "t": 20.65,
+   "land": 21.84,
+   "from": 9,
+   "to": 0,
+   "word": "it remembers all of it (rolls one digit per tick, lands 0 on the final 'it')"
+  }
+ ],
+ "tab_groups": {
+  "image": 9,
+  "report": 9,
+  "voice": 10,
+  "study": 10,
+  "memory": 9
+ },
+ "loops": [
+  {
+   "feature": "search",
+   "k": 0,
+   "lobe_deg": 102,
+   "center_xz": [
+    -1.247,
+    -5.869
+   ],
+   "radius": 6.0,
+   "draw_start": 10.32,
+   "draw_end": 11.6
+  },
+  {
+   "feature": "image",
+   "k": 1,
+   "lobe_deg": 41,
+   "center_xz": [
+    4.528,
+    -3.936
+   ],
+   "radius": 6.0,
+   "draw_start": 11.67,
+   "draw_end": 13.48
+  },
+  {
+   "feature": "report",
+   "k": 2,
+   "lobe_deg": 341,
+   "center_xz": [
+    5.673,
+    1.953
+   ],
+   "radius": 6.0,
+   "draw_start": 13.55,
+   "draw_end": 15.98
+  },
+  {
+   "feature": "voice",
+   "k": 3,
+   "lobe_deg": 282,
+   "center_xz": [
+    1.247,
+    5.869
+   ],
+   "radius": 6.0,
+   "draw_start": 16.05,
+   "draw_end": 17.51
+  },
+  {
+   "feature": "study",
+   "k": 4,
+   "lobe_deg": 221,
+   "center_xz": [
+    -4.528,
+    3.936
+   ],
+   "radius": 6.0,
+   "draw_start": 17.58,
+   "draw_end": 19.68
+  },
+  {
+   "feature": "memory",
+   "k": 5,
+   "lobe_deg": 161,
+   "center_xz": [
+    -5.673,
+    -1.953
+   ],
+   "radius": 6.0,
+   "draw_start": 20.65,
+   "draw_end": 23.78
+  }
+ ],
+ "events": [
+  {
+   "t": 0.0,
+   "id": "frame0",
+   "kind": "frame",
+   "dur": 0.0,
+   "desc": "macro: composer 'Ask anything' + cursor; matches last frame for the loop"
+  },
+  {
+   "t": 0.12,
+   "id": "cursor_blink_1",
+   "kind": "ui",
+   "dur": 0.0,
+   "desc": "cursor blink on"
+  },
+  {
+   "t": 0.25,
+   "id": "badge_land",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "'47 tabs' badge springs in"
+  },
+  {
+   "t": 0.45,
+   "id": "tab_rain_0",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "tab slab drops in behind composer"
+  },
+  {
+   "t": 0.77,
+   "id": "tab_rain_1",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "tab slab drops in behind composer"
+  },
+  {
+   "t": 0.82,
+   "id": "push_start",
+   "kind": "camera",
+   "dur": 0.0,
+   "desc": "slow push-in starts on 'tabs'"
+  },
+  {
+   "t": 1.09,
+   "id": "tab_rain_2",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "tab slab drops in behind composer"
+  },
+  {
+   "t": 1.41,
+   "id": "tab_rain_3",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "tab slab drops in behind composer"
+  },
+  {
+   "t": 1.73,
+   "id": "tab_rain_4",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "tab slab drops in behind composer"
+  },
+  {
+   "t": 2.11,
+   "id": "crash_back",
+   "kind": "camera",
+   "dur": 0.9,
+   "desc": "crash-back reveals the tab canyon"
+  },
+  {
+   "t": 3.12,
+   "id": "box_glint",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "rim-light sweep across the composer on 'box'"
+  },
+  {
+   "t": 3.12,
+   "id": "drift_to_box",
+   "kind": "camera",
+   "dur": 1.64,
+   "desc": "slow lateral drift past the composer"
+  },
+  {
+   "t": 3.7,
+   "id": "towers_wobble",
+   "kind": "move",
+   "dur": 0.0,
+   "desc": "tab towers wobble"
+  },
+  {
+   "t": 4.04,
+   "id": "tower_settle_1",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "wobbling tower settles"
+  },
+  {
+   "t": 4.76,
+   "id": "tab_lean_close",
+   "kind": "move",
+   "dur": 0.0,
+   "desc": "nearest tabs lean in on 'close'"
+  },
+  {
+   "t": 5.04,
+   "id": "domino_row",
+   "kind": "move",
+   "dur": 0.6,
+   "desc": "one row of tabs dominoes (no tab removed)"
+  },
+  {
+   "t": 5.54,
+   "id": "orbit_low",
+   "kind": "camera",
+   "dur": 2.17,
+   "desc": "low orbit reveals the six floor pads"
+  },
+  {
+   "t": 6.24,
+   "id": "pad_light_0",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "station pad lights in floor"
+  },
+  {
+   "t": 6.44,
+   "id": "pad_light_1",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "station pad lights in floor"
+  },
+  {
+   "t": 6.84,
+   "id": "pad_light_2",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "station pad lights in floor"
+  },
+  {
+   "t": 6.98,
+   "id": "pad_light_3",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "station pad lights in floor"
+  },
+  {
+   "t": 7.1,
+   "id": "pad_light_4",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "station pad lights in floor"
+  },
+  {
+   "t": 7.38,
+   "id": "pad_light_5_memory",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "6th pad (memory) pulses: 'the end'"
+  },
+  {
+   "t": 7.71,
+   "id": "swoop_to_send",
+   "kind": "camera",
+   "dur": 1.0,
+   "desc": "swoop down to send button"
+  },
+  {
+   "t": 7.88,
+   "id": "pad0_pulse",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "search pad pulses on 'first'"
+  },
+  {
+   "t": 8.74,
+   "id": "send_anticipate",
+   "kind": "move",
+   "dur": 0.0,
+   "desc": "send puck lifts 2 mm (anticipation)"
+  },
+  {
+   "t": 9.02,
+   "id": "send_press",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "send puck presses 6 mm on 'ask'"
+  },
+  {
+   "t": 9.36,
+   "id": "ribbon_emerges",
+   "kind": "move",
+   "dur": 0.0,
+   "desc": "ribbon tip leaves the puck"
+  },
+  {
+   "t": 9.62,
+   "id": "send_bottom",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "puck bottoms out, ribbon tip stretches"
+  },
+  {
+   "t": 9.92,
+   "id": "SHOCKWAVE",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "air shockwave; all tabs blow back on springs; music hard stop"
+  },
+  {
+   "t": 9.92,
+   "id": "HUSH",
+   "kind": "silence",
+   "dur": 0.4,
+   "desc": "music silence until 'and'"
+  },
+  {
+   "t": 9.97,
+   "id": "REHOOK_1",
+   "kind": "camera",
+   "dur": 0.75,
+   "desc": "RE-HOOK 1: spring whip up and around after the ribbon"
+  },
+  {
+   "t": 10.54,
+   "id": "card_1",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "result card flips upright"
+  },
+  {
+   "t": 10.94,
+   "id": "card_2",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "card 2"
+  },
+  {
+   "t": 11.1,
+   "id": "card_3",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "card 3"
+  },
+  {
+   "t": 11.28,
+   "id": "pill_1",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "citation pill pops"
+  },
+  {
+   "t": 11.46,
+   "id": "pill_2",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "citation pill pops"
+  },
+  {
+   "t": 11.6,
+   "id": "loop_close_search",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "ribbon closes the search loop (ring chime)"
+  },
+  {
+   "t": 11.67,
+   "id": "tabs_topple_38",
+   "kind": "move",
+   "dur": 0.65,
+   "desc": "9 tabs topple flat and sink through floor slots"
+  },
+  {
+   "t": 11.94,
+   "id": "canvas_land",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "canvas slab lands"
+  },
+  {
+   "t": 12.18,
+   "id": "develop_start",
+   "kind": "move",
+   "dur": 0.44,
+   "desc": "image develops center-out"
+  },
+  {
+   "t": 12.62,
+   "id": "develop_done",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "image resolves"
+  },
+  {
+   "t": 13.02,
+   "id": "image_present",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "canvas tilts 8 deg toward camera and settles"
+  },
+  {
+   "t": 13.48,
+   "id": "loop_close_image",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "ribbon closes the image loop (ring chime)"
+  },
+  {
+   "t": 13.55,
+   "id": "tabs_topple_29",
+   "kind": "move",
+   "dur": 0.65,
+   "desc": "9 tabs topple flat and sink through floor slots"
+  },
+  {
+   "t": 13.74,
+   "id": "page_0",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "report page lands on stack"
+  },
+  {
+   "t": 13.98,
+   "id": "page_1",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "report page lands on stack"
+  },
+  {
+   "t": 14.22,
+   "id": "page_2",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "report page lands on stack"
+  },
+  {
+   "t": 14.64,
+   "id": "page_3",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "report page lands on stack"
+  },
+  {
+   "t": 14.86,
+   "id": "binder_clunk",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "spine binds the report"
+  },
+  {
+   "t": 15.18,
+   "id": "cup_land",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "coffee cup slides in on 'coffee'"
+  },
+  {
+   "t": 15.48,
+   "id": "steam",
+   "kind": "move",
+   "dur": 0.5,
+   "desc": "steam rises"
+  },
+  {
+   "t": 15.98,
+   "id": "loop_close_report",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "ribbon closes the report loop (ring chime)"
+  },
+  {
+   "t": 16.05,
+   "id": "wave_lift",
+   "kind": "move",
+   "dur": 1.53,
+   "desc": "ribbon lifts into waveform; blue bounce"
+  },
+  {
+   "t": 16.05,
+   "id": "tabs_topple_19",
+   "kind": "move",
+   "dur": 0.65,
+   "desc": "10 tabs topple flat and sink through floor slots"
+  },
+  {
+   "t": 16.28,
+   "id": "wave_peak_0",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "waveform peak on word"
+  },
+  {
+   "t": 16.46,
+   "id": "wave_peak_1",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "waveform peak on word"
+  },
+  {
+   "t": 16.66,
+   "id": "wave_peak_2",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "waveform peak on word"
+  },
+  {
+   "t": 16.86,
+   "id": "wave_peak_3",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "waveform peak on word"
+  },
+  {
+   "t": 17.51,
+   "id": "loop_close_voice",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "ribbon closes the voice loop (ring chime)"
+  },
+  {
+   "t": 17.58,
+   "id": "tabs_topple_9",
+   "kind": "move",
+   "dur": 0.65,
+   "desc": "10 tabs topple flat and sink through floor slots"
+  },
+  {
+   "t": 17.78,
+   "id": "quiz_land",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "quiz card lands"
+  },
+  {
+   "t": 18.06,
+   "id": "opt_a",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "option A"
+  },
+  {
+   "t": 18.36,
+   "id": "opt_b",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "option B"
+  },
+  {
+   "t": 18.66,
+   "id": "opt_c",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "option C"
+  },
+  {
+   "t": 18.8,
+   "id": "opt_press",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "option B pressed on 'sticks'"
+  },
+  {
+   "t": 19.1,
+   "id": "check_land",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "white check lands"
+  },
+  {
+   "t": 19.4,
+   "id": "quiz_settle",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "quiz card settles, option springs back"
+  },
+  {
+   "t": 19.68,
+   "id": "loop_close_study",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "ribbon closes the study loop (ring chime)"
+  },
+  {
+   "t": 19.75,
+   "id": "REHOOK_2",
+   "kind": "camera",
+   "dur": 0.9,
+   "desc": "RE-HOOK 2: rocket crane up and 180 deg over to the memory pad"
+  },
+  {
+   "t": 20.65,
+   "id": "PROJECTS_SLAM",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "giant Projects slab slams up out of the floor (surprise landing)"
+  },
+  {
+   "t": 20.75,
+   "id": "tab_to_project_0",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "last tabs flip and file into the project (counter tick)"
+  },
+  {
+   "t": 20.871,
+   "id": "tab_to_project_1",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "last tabs flip and file into the project (counter tick)"
+  },
+  {
+   "t": 20.992,
+   "id": "tab_to_project_2",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "last tabs flip and file into the project (counter tick)"
+  },
+  {
+   "t": 21.113,
+   "id": "tab_to_project_3",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "last tabs flip and file into the project (counter tick)"
+  },
+  {
+   "t": 21.234,
+   "id": "tab_to_project_4",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "last tabs flip and file into the project (counter tick)"
+  },
+  {
+   "t": 21.24,
+   "id": "toggle_1",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "toggle 'Reference saved memories' flips on"
+  },
+  {
+   "t": 21.356,
+   "id": "tab_to_project_5",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "last tabs flip and file into the project (counter tick)"
+  },
+  {
+   "t": 21.477,
+   "id": "tab_to_project_6",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "last tabs flip and file into the project (counter tick)"
+  },
+  {
+   "t": 21.598,
+   "id": "tab_to_project_7",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "last tabs flip and file into the project (counter tick)"
+  },
+  {
+   "t": 21.7,
+   "id": "toggle_2",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "toggle 'Reference chat history' flips on"
+  },
+  {
+   "t": 21.719,
+   "id": "tab_to_project_8",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "last tabs flip and file into the project (counter tick)"
+  },
+  {
+   "t": 21.84,
+   "id": "COUNTER_ZERO",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "counter lands on 0"
+  },
+  {
+   "t": 22.14,
+   "id": "project_lid",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "project slab lid settles after the zero hit"
+  },
+  {
+   "t": 22.44,
+   "id": "recall_search",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "search hero object flies home into the project"
+  },
+  {
+   "t": 22.82,
+   "id": "recall_image",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "image hero object flies home into the project"
+  },
+  {
+   "t": 23.14,
+   "id": "recall_report",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "report hero object flies home into the project"
+  },
+  {
+   "t": 23.58,
+   "id": "recall_voice",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "voice hero object flies home into the project"
+  },
+  {
+   "t": 23.78,
+   "id": "recall_study",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "study hero object flies home into the project"
+  },
+  {
+   "t": 23.78,
+   "id": "loop_6_closes",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "sixth loop closes on 'zero'"
+  },
+  {
+   "t": 23.78,
+   "id": "loop_close_memory",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "ribbon closes the memory loop (ring chime)"
+  },
+  {
+   "t": 23.93,
+   "id": "crane_up",
+   "kind": "camera",
+   "dur": 0.87,
+   "desc": "crane to top-down"
+  },
+  {
+   "t": 24.03,
+   "id": "stations_sink",
+   "kind": "move",
+   "dur": 0.45,
+   "desc": "stations sink into floor"
+  },
+  {
+   "t": 24.8,
+   "id": "rings_read",
+   "kind": "hit",
+   "dur": 0.0,
+   "desc": "top-down: six glowing loops read as the logo's construction grid"
+  },
+  {
+   "t": 24.8,
+   "id": "rings_settle",
+   "kind": "move",
+   "dur": 0.9,
+   "desc": "rings tighten onto the logo grid with a damped settle"
+  },
+  {
+   "t": 24.95,
+   "id": "tile_rise",
+   "kind": "land",
+   "dur": 0.45,
+   "desc": "white app-icon tile rises under the rings (black logo needs a light ground)"
+  },
+  {
+   "t": 25.3,
+   "id": "logo_wipe",
+   "kind": "move",
+   "dur": 0.8,
+   "desc": "official logo masked in from centre"
+  },
+  {
+   "t": 25.9,
+   "id": "rings_fade",
+   "kind": "move",
+   "dur": 0.7,
+   "desc": "rings fade out, logo stays unaltered"
+  },
+  {
+   "t": 26.02,
+   "id": "tagline_land",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "keycap 'Ask' lands under the tile"
+  },
+  {
+   "t": 26.26,
+   "id": "tagline_land_2",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "keycap 'anything' lands"
+  },
+  {
+   "t": 26.71,
+   "id": "hold_push_0",
+   "kind": "move",
+   "dur": 0.0,
+   "desc": "slow push + roll easing out"
+  },
+  {
+   "t": 27.16,
+   "id": "hold_push_1",
+   "kind": "move",
+   "dur": 0.0,
+   "desc": "slow push + roll easing out"
+  },
+  {
+   "t": 27.61,
+   "id": "hold_push_2",
+   "kind": "move",
+   "dur": 0.0,
+   "desc": "slow push + roll easing out"
+  },
+  {
+   "t": 27.9,
+   "id": "camera_settle",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "camera settles; logo pixel-exact from here"
+  },
+  {
+   "t": 28.0,
+   "id": "signature_land",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "'Made by [YOUR NAME]'"
+  },
+  {
+   "t": 28.35,
+   "id": "disclaimer_land",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "disclaimer line"
+  },
+  {
+   "t": 28.4,
+   "id": "sheen_sweep",
+   "kind": "move",
+   "dur": 0.9,
+   "desc": "soft light sweep across the tile"
+  },
+  {
+   "t": 28.85,
+   "id": "end_hold",
+   "kind": "move",
+   "dur": 0.0,
+   "desc": "hold"
+  },
+  {
+   "t": 29.35,
+   "id": "LOOP_DIVE",
+   "kind": "camera",
+   "dur": 0.65,
+   "desc": "dive to frame-0 position; composer rises through logo's centre hole; texts fade"
+  },
+  {
+   "t": 29.88,
+   "id": "composer_land",
+   "kind": "land",
+   "dur": 0.0,
+   "desc": "composer settles = frame 0"
+  }
+ ],
+ "silences": [
+  [
+   0.0,
+   0.09
+  ],
+  [
+   1.69,
+   2.11
+  ],
+  [
+   5.14,
+   5.27
+  ],
+  [
+   5.91,
+   6.24
+  ],
+  [
+   6.49,
+   6.57
+  ],
+  [
+   7.38,
+   7.71
+  ],
+  [
+   8.49,
+   8.71
+  ],
+  [
+   9.42,
+   9.51
+  ],
+  [
+   9.99,
+   10.32
+  ],
+  [
+   11.44,
+   11.67
+  ],
+  [
+   13.21,
+   13.38
+  ],
+  [
+   13.4,
+   13.55
+  ],
+  [
+   15.76,
+   16.05
+  ],
+  [
+   17.33,
+   17.58
+  ],
+  [
+   19.41,
+   19.75
+  ],
+  [
+   20.44,
+   20.65
+  ],
+  [
+   21.38,
+   21.53
+  ],
+  [
+   21.94,
+   22.31
+  ],
+  [
+   24.21,
+   24.66
+  ],
+  [
+   25.56,
+   26.02
+  ],
+  [
+   26.33,
+   26.42
+  ],
+  [
+   26.91,
+   27.17
+  ]
+ ],
+ "words": [
+  {
+   "i": 0,
+   "w": "Forty-seven",
+   "start": 0.09,
+   "end": 0.82,
+   "p": 0.0
+  },
+  {
+   "i": 1,
+   "w": "tabs",
+   "start": 0.82,
+   "end": 1.22,
+   "p": 0.986
+  },
+  {
+   "i": 2,
+   "w": "open,",
+   "start": 1.22,
+   "end": 1.62,
+   "p": 0.993
+  },
+  {
+   "i": 3,
+   "w": "and",
+   "start": 2.11,
+   "end": 2.2,
+   "p": 0.99
+  },
+  {
+   "i": 4,
+   "w": "the",
+   "start": 2.2,
+   "end": 2.34,
+   "p": 0.997
+  },
+  {
+   "i": 5,
+   "w": "last",
+   "start": 2.34,
+   "end": 2.66,
+   "p": 0.999
+  },
+  {
+   "i": 6,
+   "w": "thing",
+   "start": 2.66,
+   "end": 2.92,
+   "p": 0.995
+  },
+  {
+   "i": 7,
+   "w": "this",
+   "start": 2.92,
+   "end": 3.12,
+   "p": 0.992
+  },
+  {
+   "i": 8,
+   "w": "box",
+   "start": 3.12,
+   "end": 3.36,
+   "p": 0.997
+  },
+  {
+   "i": 9,
+   "w": "does",
+   "start": 3.36,
+   "end": 3.7,
+   "p": 0.999
+  },
+  {
+   "i": 10,
+   "w": "is",
+   "start": 3.7,
+   "end": 3.94,
+   "p": 0.968
+  },
+  {
+   "i": 11,
+   "w": "the",
+   "start": 3.94,
+   "end": 4.12,
+   "p": 0.992
+  },
+  {
+   "i": 12,
+   "w": "reason",
+   "start": 4.12,
+   "end": 4.44,
+   "p": 0.998
+  },
+  {
+   "i": 13,
+   "w": "you'll",
+   "start": 4.44,
+   "end": 4.76,
+   "p": 0.977
+  },
+  {
+   "i": 14,
+   "w": "close",
+   "start": 4.76,
+   "end": 5.04,
+   "p": 0.994
+  },
+  {
+   "i": 15,
+   "w": "every",
+   "start": 5.04,
+   "end": 5.54,
+   "p": 0.701
+  },
+  {
+   "i": 16,
+   "w": "one,",
+   "start": 5.54,
+   "end": 5.91,
+   "p": 0.989
+  },
+  {
+   "i": 17,
+   "w": "so",
+   "start": 6.24,
+   "end": 6.44,
+   "p": 0.988
+  },
+  {
+   "i": 18,
+   "w": "stay",
+   "start": 6.44,
+   "end": 6.84,
+   "p": 0.955
+  },
+  {
+   "i": 19,
+   "w": "to",
+   "start": 6.84,
+   "end": 6.98,
+   "p": 0.95
+  },
+  {
+   "i": 20,
+   "w": "the",
+   "start": 6.98,
+   "end": 7.1,
+   "p": 0.998
+  },
+  {
+   "i": 21,
+   "w": "end,",
+   "start": 7.1,
+   "end": 7.38,
+   "p": 1.0
+  },
+  {
+   "i": 22,
+   "w": "because",
+   "start": 7.71,
+   "end": 7.88,
+   "p": 0.993
+  },
+  {
+   "i": 23,
+   "w": "first,",
+   "start": 7.88,
+   "end": 8.3,
+   "p": 0.954
+  },
+  {
+   "i": 24,
+   "w": "you",
+   "start": 8.74,
+   "end": 8.82,
+   "p": 0.998
+  },
+  {
+   "i": 25,
+   "w": "just",
+   "start": 8.82,
+   "end": 9.02,
+   "p": 0.998
+  },
+  {
+   "i": 26,
+   "w": "ask",
+   "start": 9.02,
+   "end": 9.36,
+   "p": 0.992
+  },
+  {
+   "i": 27,
+   "w": "anything,",
+   "start": 9.36,
+   "end": 9.92,
+   "p": 0.991
+  },
+  {
+   "i": 28,
+   "w": "and",
+   "start": 10.32,
+   "end": 10.4,
+   "p": 0.997
+  },
+  {
+   "i": 29,
+   "w": "it",
+   "start": 10.4,
+   "end": 10.54,
+   "p": 0.997
+  },
+  {
+   "i": 30,
+   "w": "searches",
+   "start": 10.54,
+   "end": 10.84,
+   "p": 0.998
+  },
+  {
+   "i": 31,
+   "w": "the",
+   "start": 10.84,
+   "end": 11.1,
+   "p": 0.993
+  },
+  {
+   "i": 32,
+   "w": "web,",
+   "start": 11.1,
+   "end": 11.36,
+   "p": 0.876
+  },
+  {
+   "i": 33,
+   "w": "draws",
+   "start": 11.67,
+   "end": 11.94,
+   "p": 0.996
+  },
+  {
+   "i": 34,
+   "w": "what",
+   "start": 11.94,
+   "end": 12.18,
+   "p": 0.997
+  },
+  {
+   "i": 35,
+   "w": "you",
+   "start": 12.18,
+   "end": 12.34,
+   "p": 0.999
+  },
+  {
+   "i": 36,
+   "w": "can't",
+   "start": 12.34,
+   "end": 12.62,
+   "p": 0.996
+  },
+  {
+   "i": 37,
+   "w": "explain,",
+   "start": 12.62,
+   "end": 13.04,
+   "p": 0.998
+  },
+  {
+   "i": 38,
+   "w": "writes",
+   "start": 13.55,
+   "end": 13.74,
+   "p": 0.998
+  },
+  {
+   "i": 39,
+   "w": "the",
+   "start": 13.74,
+   "end": 13.98,
+   "p": 0.999
+  },
+  {
+   "i": 40,
+   "w": "whole",
+   "start": 13.98,
+   "end": 14.22,
+   "p": 0.998
+  },
+  {
+   "i": 41,
+   "w": "report",
+   "start": 14.22,
+   "end": 14.64,
+   "p": 0.997
+  },
+  {
+   "i": 42,
+   "w": "while",
+   "start": 14.64,
+   "end": 14.86,
+   "p": 0.994
+  },
+  {
+   "i": 43,
+   "w": "you",
+   "start": 14.86,
+   "end": 15.04,
+   "p": 0.999
+  },
+  {
+   "i": 44,
+   "w": "get",
+   "start": 15.04,
+   "end": 15.18,
+   "p": 0.998
+  },
+  {
+   "i": 45,
+   "w": "coffee,",
+   "start": 15.18,
+   "end": 15.64,
+   "p": 0.994
+  },
+  {
+   "i": 46,
+   "w": "talks",
+   "start": 16.05,
+   "end": 16.28,
+   "p": 0.998
+  },
+  {
+   "i": 47,
+   "w": "it",
+   "start": 16.28,
+   "end": 16.46,
+   "p": 0.997
+  },
+  {
+   "i": 48,
+   "w": "through",
+   "start": 16.46,
+   "end": 16.66,
+   "p": 0.261
+  },
+  {
+   "i": 49,
+   "w": "out",
+   "start": 16.66,
+   "end": 16.86,
+   "p": 0.987
+  },
+  {
+   "i": 50,
+   "w": "loud,",
+   "start": 16.86,
+   "end": 17.18,
+   "p": 0.994
+  },
+  {
+   "i": 51,
+   "w": "teaches",
+   "start": 17.58,
+   "end": 17.78,
+   "p": 0.994
+  },
+  {
+   "i": 52,
+   "w": "it",
+   "start": 17.78,
+   "end": 18.06,
+   "p": 0.999
+  },
+  {
+   "i": 53,
+   "w": "back",
+   "start": 18.06,
+   "end": 18.36,
+   "p": 0.999
+  },
+  {
+   "i": 54,
+   "w": "until",
+   "start": 18.36,
+   "end": 18.66,
+   "p": 0.996
+  },
+  {
+   "i": 55,
+   "w": "it",
+   "start": 18.66,
+   "end": 18.8,
+   "p": 0.998
+  },
+  {
+   "i": 56,
+   "w": "sticks,",
+   "start": 18.8,
+   "end": 19.16,
+   "p": 0.989
+  },
+  {
+   "i": 57,
+   "w": "and",
+   "start": 19.75,
+   "end": 19.84,
+   "p": 0.998
+  },
+  {
+   "i": 58,
+   "w": "finally,",
+   "start": 19.84,
+   "end": 20.34,
+   "p": 0.966
+  },
+  {
+   "i": 59,
+   "w": "it",
+   "start": 20.65,
+   "end": 20.74,
+   "p": 0.998
+  },
+  {
+   "i": 60,
+   "w": "remembers",
+   "start": 20.74,
+   "end": 21.24,
+   "p": 0.999
+  },
+  {
+   "i": 61,
+   "w": "all",
+   "start": 21.24,
+   "end": 21.7,
+   "p": 0.997
+  },
+  {
+   "i": 62,
+   "w": "of",
+   "start": 21.7,
+   "end": 21.84,
+   "p": 0.997
+  },
+  {
+   "i": 63,
+   "w": "it,",
+   "start": 21.84,
+   "end": 21.94,
+   "p": 1.0
+  },
+  {
+   "i": 64,
+   "w": "so",
+   "start": 22.31,
+   "end": 22.44,
+   "p": 0.991
+  },
+  {
+   "i": 65,
+   "w": "tomorrow",
+   "start": 22.44,
+   "end": 22.82,
+   "p": 0.987
+  },
+  {
+   "i": 66,
+   "w": "you",
+   "start": 22.82,
+   "end": 23.14,
+   "p": 0.478
+  },
+  {
+   "i": 67,
+   "w": "don't",
+   "start": 23.14,
+   "end": 23.28,
+   "p": 0.999
+  },
+  {
+   "i": 68,
+   "w": "start",
+   "start": 23.28,
+   "end": 23.58,
+   "p": 0.988
+  },
+  {
+   "i": 69,
+   "w": "from",
+   "start": 23.58,
+   "end": 23.78,
+   "p": 0.998
+  },
+  {
+   "i": 70,
+   "w": "zero,",
+   "start": 23.78,
+   "end": 24.1,
+   "p": 0.982
+  },
+  {
+   "i": 71,
+   "w": "ChatGPT,",
+   "start": 24.8,
+   "end": 25.42,
+   "p": 0.482
+  },
+  {
+   "i": 72,
+   "w": "ask",
+   "start": 26.02,
+   "end": 26.26,
+   "p": 0.716
+  },
+  {
+   "i": 73,
+   "w": "anything.",
+   "start": 26.26,
+   "end": 26.72,
+   "p": 0.995
+  }
+ ],
+ "density_gaps_over_0_5s": []
+}

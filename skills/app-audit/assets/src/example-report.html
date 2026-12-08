@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+body { position:relative; overflow:hidden; }
+.kicker { font-family:'IBM Plex Mono',monospace; font-size:16px; letter-spacing:.2em; color:var(--muted); }
+h2 { font-size:52px; letter-spacing:-.035em; line-height:1.02; margin-top:12px; }
+.note { font-size:15px; color:var(--muted); }
+.card { background:#fff; border:2px solid var(--ink); border-radius:12px; box-shadow:6px 6px 0 var(--ink); overflow:hidden; }
+.lab { font-family:'IBM Plex Mono',monospace; font-weight:600; font-size:13px; letter-spacing:.12em; padding:5px 10px;
+  border-radius:6px; display:inline-block; }
+.bad { background:var(--red); color:#fff; } .good { background:var(--green); color:#fff; }
+
+body { width:1600px; height:900px; }
+.hd { position:absolute; left:70px; top:56px; }
+.doc { position:absolute; left:70px; top:230px; width:780px; }
+.doc .bar { padding:14px 18px; border-bottom:2px solid var(--ink); display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:14px; background:var(--paper2); }
+table { border-collapse:collapse; width:100%; }
+td { padding:11px 14px; border-bottom:1px solid #EEE9DD; font-size:16px; vertical-align:middle; }
+td.m { font-family:'IBM Plex Mono',monospace; font-size:13px; white-space:nowrap; color:#3A3731; }
+td.fx { font-family:'IBM Plex Mono',monospace; font-weight:600; color:var(--green); }
+.term { position:absolute; left:900px; top:230px; width:630px; background:var(--ink); color:#E9E5DA; border-radius:12px;
+  box-shadow:6px 6px 0 #8C8676; font-family:'IBM Plex Mono',monospace; font-size:14.5px; line-height:1.55; padding:0 0 18px; overflow:hidden; }
+.term .tb { display:flex; gap:7px; padding:12px 14px; background:#24221F; margin-bottom:14px; }
+.term .tb i { width:11px; height:11px; border-radius:50%; background:#4A4640; display:block; }
+.term .tb span { margin-left:10px; font-size:12.5px; color:#9A9488; }
+.term div { padding:0 20px; white-space:pre-wrap; }
+.term .ok { color:#E9E5DA; } .term .ok::first-letter { color:var(--lime); }
+.term .res { color:var(--lime); font-weight:600; }
+.term .cmd { color:var(--lime); }
+</style></head><body><div class="grain"></div>
+<div class="hd"><div class="kicker">STEP 5-6 · REPORT + PROOF</div>
+<h2>AUDIT.md says what, where and how to fix.<br>prove.py checks the skill did its job.</h2></div>
+<div class="doc card"><div class="bar"><b>sample-app-fixed/AUDIT.md</b><span>critical + high only</span></div><table><tr><td class="m">F-01</td><td><span class="sev critical">CRITICAL</span></td><td>SQL injection in login (login without password)</td><td class="m">app.py:61</td><td class="fx">yes</td></tr><tr><td class="m">F-03</td><td><span class="sev critical">CRITICAL</span></td><td>Secrets in code: Flask session key and a payment API key</td><td class="m">app.py:12</td><td class="fx">yes</td></tr><tr><td class="m">F-02</td><td><span class="sev high">HIGH</span></td><td>XSS: reflected in search, stored in note body</td><td class="m">templates/notes.html:9</td><td class="fx">yes</td></tr><tr><td class="m">F-04</td><td><span class="sev high">HIGH</span></td><td>Broken access control: any user can read any note</td><td class="m">app.py:100</td><td class="fx">yes</td></tr><tr><td class="m">F-05</td><td><span class="sev high">HIGH</span></td><td>Passwords stored and compared as plain text</td><td class="m">app.py:40</td><td class="fx">yes</td></tr><tr><td class="m">F-06</td><td><span class="sev high">HIGH</span></td><td>No CSRF protection on any form; logout by GET</td><td class="m">app.py:55-93</td><td class="fx">yes</td></tr><tr><td class="m">F-07</td><td><span class="sev high">HIGH</span></td><td>No login lockout or rate limit</td><td class="m">app.py:55</td><td class="fx">yes</td></tr><tr><td class="m">F-08</td><td><span class="sev high">HIGH</span></td><td>Debug mode on: stack trace and debugger page shown to users</td><td class="m">app.py:109</td><td class="fx">yes</td></tr></table></div>
+<div class="term"><div class="tb"><i></i><i></i><i></i><span>python tests/prove.py</span></div><div class="cmd">$ python tests/prove.py</div><div class="">App: sample-app   expecting: all planted bugs FOUND</div><div class="">&nbsp;</div><div class="ok">  [OK ] 1 dead button (click test): found</div><div class="ok">  [OK ] 2 duplicate button (click test): found</div><div class="ok">  [OK ] 3 SQL injection (code scan): found</div><div class="ok">  [OK ] 3 SQL injection (confirmed live on login): found</div><div class="ok">  [OK ] 4 XSS (code scan): found</div><div class="ok">  [OK ] 4 XSS reflected (confirmed live on search): found</div><div class="ok">  [OK ] 4 XSS stored (confirmed live on note body): found</div><div class="ok">  [OK ] 5 missing access check (user B reads A&#x27;s note): found</div><div class="ok">  [OK ] 6 secret in code (code scan): found</div><div class="ok">  [OK ] UI bugs seen at both screen sizes: [&#x27;desktop-1440&#x27;, &#x27;phone-390&#x27;]</div><div class="">&nbsp;</div><div class="">&nbsp;</div><div class="res">RESULT: PASS</div></div>
+</body></html>

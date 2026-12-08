@@ -1,0 +1,112 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Anton';src:url('../../examples/the-lantern-floor/ep01/fonts/Anton-Regular.ttf') format('truetype');}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head>
+<body><canvas id="c"></canvas>
+<script>
+// Logo and banner for the repo. drawLogo(size) / drawBanner(w, h) draw onto #c.
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+const FONT = '"Anton","Impact",sans-serif';
+const PILLS = [['#2e7dff', '1'], ['#f0a020', '2'], ['#e03030', '3']];
+
+function glow(x, y, r, col, a) {
+  g.save(); g.globalCompositeOperation = 'lighter';
+  const gr = g.createRadialGradient(x, y, 0, x, y, r);
+  gr.addColorStop(0, `rgba(${col},${a})`); gr.addColorStop(0.35, `rgba(${col},${a * 0.35})`); gr.addColorStop(1, `rgba(${col},0)`);
+  g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore();
+}
+function flame(x, y, h) {
+  const w = h * 0.36;
+  g.save(); g.globalCompositeOperation = 'lighter';
+  const gr = g.createRadialGradient(x, y - h * 0.3, 0, x, y - h * 0.3, h * 0.8);
+  gr.addColorStop(0, 'rgba(255,250,225,1)'); gr.addColorStop(0.3, 'rgba(255,205,100,.95)'); gr.addColorStop(0.7, 'rgba(255,115,35,.6)'); gr.addColorStop(1, 'rgba(200,40,10,0)');
+  g.fillStyle = gr; g.beginPath(); g.moveTo(x, y - h);
+  g.bezierCurveTo(x + w * 0.9, y - h * 0.45, x + w * 0.8, y, x, y); g.bezierCurveTo(x - w * 0.8, y, x - w * 0.9, y - h * 0.45, x, y - h);
+  g.fill(); g.restore();
+}
+// the loop: a glowing ring with an arrowhead, drawn as three coloured arcs
+function loopRing(cx, cy, r, lw) {
+  const segs = [[-0.55, 1.4], [1.55, 3.5], [3.65, 5.55]];
+  segs.forEach(([a, b], i) => {
+    g.save(); g.lineCap = 'round'; g.lineWidth = lw; g.strokeStyle = PILLS[i][0];
+    g.shadowColor = PILLS[i][0]; g.shadowBlur = lw * 1.4;
+    g.beginPath(); g.arc(cx, cy, r, a, b); g.stroke(); g.restore();
+    const ex = cx + Math.cos(b) * r, ey = cy + Math.sin(b) * r, tx = -Math.sin(b), ty = Math.cos(b);
+    g.save(); g.fillStyle = PILLS[i][0]; g.shadowColor = PILLS[i][0]; g.shadowBlur = lw;
+    g.beginPath(); g.moveTo(ex + tx * lw * 1.3, ey + ty * lw * 1.3);
+    g.lineTo(ex - tx * lw * 0.2 + Math.cos(b) * lw * 1.1, ey - ty * lw * 0.2 + Math.sin(b) * lw * 1.1);
+    g.lineTo(ex - tx * lw * 0.2 - Math.cos(b) * lw * 1.1, ey - ty * lw * 0.2 - Math.sin(b) * lw * 1.1); g.closePath(); g.fill(); g.restore();
+  });
+}
+function stick(x, y, s, col) {
+  g.save(); g.strokeStyle = col; g.lineWidth = s * 0.07; g.lineCap = 'round'; g.shadowColor = col; g.shadowBlur = s * 0.15;
+  g.beginPath(); g.arc(x, y - s * 0.86, s * 0.12, 0, 7); g.stroke();
+  g.beginPath(); g.moveTo(x, y - s * 0.74); g.lineTo(x, y - s * 0.36);
+  g.moveTo(x, y - s * 0.36); g.lineTo(x - s * 0.14, y); g.moveTo(x, y - s * 0.36); g.lineTo(x + s * 0.14, y);
+  g.moveTo(x, y - s * 0.64); g.lineTo(x - s * 0.2, y - s * 0.44); g.moveTo(x, y - s * 0.64); g.lineTo(x + s * 0.22, y - s * 0.5);
+  g.stroke(); g.restore();
+}
+function pill(x, y, w, h, col, n, label, fs) {
+  g.fillStyle = col; g.beginPath(); g.roundRect(x, y, w, h, h / 2); g.fill();
+  g.fillStyle = '#fff'; g.beginPath(); g.arc(x + h / 2, y + h / 2, h * 0.34, 0, 7); g.fill();
+  g.fillStyle = '#000'; g.font = `${h * 0.46}px ${FONT}`; g.textAlign = 'center'; g.fillText(n, x + h / 2, y + h * 0.66);
+  if (label) { g.fillStyle = '#fff'; g.textAlign = 'left'; g.font = `${fs}px ${FONT}`; g.fillText(label, x + h * 0.98, y + h * 0.67); }
+}
+
+window.drawLogo = function (S) {
+  cv.width = cv.height = S;
+  const bg = g.createRadialGradient(S / 2, S * 0.45, 0, S / 2, S / 2, S * 0.75);
+  bg.addColorStop(0, '#2a1a22'); bg.addColorStop(1, '#09070c');
+  g.fillStyle = bg; g.beginPath(); g.roundRect(0, 0, S, S, S * 0.2); g.fill();
+  loopRing(S / 2, S / 2, S * 0.33, S * 0.045);
+  glow(S / 2, S * 0.5, S * 0.3, '255,150,60', 0.55);
+  flame(S / 2, S * 0.56, S * 0.24);
+  g.fillStyle = '#fff'; g.font = `${S * 0.1}px ${FONT}`; g.textAlign = 'center';
+  g.lineWidth = S * 0.02; g.strokeStyle = '#000'; g.lineJoin = 'round';
+  g.strokeText('2D', S / 2, S * 0.725); g.fillText('2D', S / 2, S * 0.725);
+};
+
+window.drawBanner = function (W, H) {
+  cv.width = W; cv.height = H;
+  g.fillStyle = '#0b080e'; g.fillRect(0, 0, W, H);
+  // a corridor of lanterns behind the title
+  const vx = W * 0.62, vy = H * 0.44;
+  for (let i = 0; i < 18; i++) {
+    const d = 1 - i / 18, s = d * d;
+    for (const sd of [-1, 1]) {
+      const x = vx + sd * (40 + 440 * s), y = vy - 20 - 160 * s;
+      glow(x, y, 10 + 70 * s, '255,150,65', 0.35 + 0.3 * s); flame(x, y + 8 * s + 3, 6 + 26 * s);
+    }
+  }
+  const fl = g.createLinearGradient(0, vy, 0, H); fl.addColorStop(0, 'rgba(60,35,35,0)'); fl.addColorStop(1, 'rgba(70,40,36,.9)');
+  g.fillStyle = fl; g.beginPath(); g.moveTo(vx - 20, vy); g.lineTo(vx + 20, vy); g.lineTo(W + 300, H); g.lineTo(vx - 900, H); g.closePath(); g.fill();
+  glow(vx, vy, 60, '150,180,255', 0.5);
+  g.fillStyle = '#020205'; g.fillRect(vx - 8, vy - 22, 16, 22);
+  stick(vx - 10, H * 0.93, 210, '#7fe7ff');
+  stick(vx + 95, H * 0.93, 180, '#ffb36b');
+  // phone frame with the vote
+  const pw = H * 0.46, ph = H * 0.82, px = W - pw - 48, py = H * 0.09;
+  g.save(); g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 40;
+  g.fillStyle = 'rgba(12,9,14,.88)'; g.beginPath(); g.roundRect(px, py, pw, ph, 34); g.fill(); g.restore();
+  g.strokeStyle = 'rgba(255,255,255,.22)'; g.lineWidth = 4; g.beginPath(); g.roundRect(px, py, pw, ph, 34); g.stroke();
+  g.fillStyle = '#fff'; g.font = `${pw * 0.11}px ${FONT}`; g.textAlign = 'center'; g.fillText('WHAT DO YOU DO?', px + pw / 2, py + ph * 0.3);
+  ['SHARE', 'RUN', 'FOLLOW'].forEach((t, i) => pill(px + pw * 0.08, py + ph * (0.38 + i * 0.15), pw * 0.84, ph * 0.1, PILLS[i][0], PILLS[i][1], t, pw * 0.085));
+  // logo + title
+  const L = H * 0.3;
+  g.save(); g.translate(70, 70); const S = L;
+  loopRing(S / 2, S / 2, S * 0.36, S * 0.06); glow(S / 2, S / 2, S * 0.32, '255,150,60', 0.6); flame(S / 2, S * 0.64, S * 0.3);
+  g.restore();
+  const tx = 70;
+  g.textAlign = 'left'; g.lineJoin = 'round'; g.strokeStyle = '#000';
+  g.font = `${H * 0.15}px ${FONT}`; g.lineWidth = 12;
+  g.strokeText('2D VOTE LOOP', tx, H * 0.6); g.fillStyle = '#fff'; g.fillText('2D VOTE LOOP', tx, H * 0.6);
+  g.strokeText('SERIES SKILL', tx, H * 0.76); g.fillStyle = '#ffd23f'; g.fillText('SERIES SKILL', tx, H * 0.76);
+  g.font = `600 ${H * 0.038}px "Liberation Sans",Arial,sans-serif`; g.fillStyle = 'rgba(255,255,255,.82)';
+  g.fillText('Vertical story episodes that end on a vote.', tx, H * 0.85);
+  g.fillText('Drawn in code, rendered with ffmpeg.', tx, H * 0.905);
+  g.fillText('A skill for Claude Code.', tx, H * 0.96);
+};
+document.fonts.load('100px Anton').then(() => { window.READY = true; });
+</script></body></html>

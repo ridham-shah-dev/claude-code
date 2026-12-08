@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>3D Vote Loop Series Skill</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#14201c"/><stop offset="1" stop-color="#06080a"/>
+    </radialGradient>
+    <radialGradient id="btn" cx="50%" cy="45%" r="55%">
+      <stop offset="0" stop-color="#e9fff3"/><stop offset=".55" stop-color="#7dffb5"/><stop offset="1" stop-color="#1f9c62"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#f2f5f7"/>
+    </marker>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="none" stroke="#2a3a33" stroke-width="4"/>
+  <!-- the vote loop: two arcs chasing each other around the button -->
+  <path d="M 256 92 A 164 164 0 0 1 412 300" fill="none" stroke="#f2f5f7" stroke-width="20" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <path d="M 256 420 A 164 164 0 0 1 100 212" fill="none" stroke="#f2f5f7" stroke-width="20" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <!-- the glowing 0 button -->
+  <circle cx="256" cy="256" r="104" fill="url(#btn)" filter="url(#glow)"/>
+  <circle cx="256" cy="256" r="104" fill="none" stroke="#c8ffe0" stroke-width="7"/>
+  <text x="256" y="300" text-anchor="middle" font-family="Anton, Impact, 'Arial Narrow', sans-serif" font-size="132" font-weight="700" fill="#0b3a22">0</text>
+</svg>

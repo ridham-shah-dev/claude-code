@@ -1,0 +1,1126 @@
+{
+ "series": "FLOOR ZERO",
+ "episode": 1,
+ "look": "premium3d",
+ "cut": "short",
+ "previous_vote_winner": null,
+ "voice_file": "voice/floor_zero_ep01_adam_v3.mp3",
+ "ticking_number": "elevator floor counter (3,2,1,0,-1) + door timer 10..3 + HUD clock",
+ "lines": [
+  {
+   "t": 0.0,
+   "voice": "The elevator in your building has a new button.",
+   "src": [
+    0.0,
+    2.9
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 0.0,
+     "caption": "THE ELEVATOR"
+    },
+    {
+     "t": 0.64,
+     "caption": "IN YOUR BUILDING"
+    },
+    {
+     "t": 1.48,
+     "caption": "HAS A NEW"
+    },
+    {
+     "t": 2.5,
+     "caption": "BUTTON."
+    }
+   ]
+  },
+  {
+   "t": 3.03,
+   "voice": "And it's 2:47 in the morning.",
+   "src": [
+    3.7,
+    5.26
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 3.03,
+     "caption": "AND IT'S"
+    },
+    {
+     "t": 3.29,
+     "caption": "2:47"
+    },
+    {
+     "t": 4.01,
+     "caption": "IN THE MORNING."
+    }
+   ]
+  },
+  {
+   "t": 4.72,
+   "voice": "You're completely alone.",
+   "src": [
+    5.78,
+    6.92
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 4.72,
+     "caption": "YOU'RE"
+    },
+    {
+     "t": 4.94,
+     "caption": "COMPLETELY ALONE."
+    }
+   ]
+  },
+  {
+   "t": 5.99,
+   "voice": "Your phone is dying.",
+   "src": [
+    7.4,
+    8.28
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 5.99,
+     "caption": "YOUR PHONE"
+    },
+    {
+     "t": 6.43,
+     "caption": "IS DYING."
+    }
+   ]
+  },
+  {
+   "t": 7.0,
+   "voice": "There's no signal,",
+   "src": [
+    8.68,
+    9.48
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 7.0,
+     "caption": "THERE'S NO SIGNAL,"
+    }
+   ]
+  },
+  {
+   "t": 7.93,
+   "voice": "and the stairs are chained shut.",
+   "src": [
+    9.82,
+    11.4
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 7.93,
+     "caption": "AND THE STAIRS"
+    },
+    {
+     "t": 8.55,
+     "caption": "ARE CHAINED SHUT."
+    }
+   ]
+  },
+  {
+   "t": 9.64,
+   "voice": "So you step inside,",
+   "src": [
+    12.1,
+    13.1
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 9.64,
+     "caption": "SO YOU"
+    },
+    {
+     "t": 9.94,
+     "caption": "STEP INSIDE,"
+    }
+   ]
+  },
+  {
+   "t": 10.77,
+   "voice": "and right below floor one, there's a button that wasn't there yesterday.",
+   "src": [
+    13.48,
+    17.14
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 10.77,
+     "caption": "AND RIGHT BELOW"
+    },
+    {
+     "t": 11.63,
+     "caption": "FLOOR 1,"
+    },
+    {
+     "t": 12.47,
+     "caption": "THERE'S A BUTTON"
+    },
+    {
+     "t": 13.11,
+     "caption": "THAT WASN'T THERE"
+    },
+    {
+     "t": 13.97,
+     "caption": "YESTERDAY."
+    }
+   ]
+  },
+  {
+   "t": 14.56,
+   "voice": "A glowing zero,",
+   "src": [
+    17.72,
+    18.86
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 14.56,
+     "caption": "A GLOWING ZERO,"
+    }
+   ]
+  },
+  {
+   "t": 15.83,
+   "voice": "and you press it.",
+   "src": [
+    19.44,
+    20.46
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 15.83,
+     "caption": "AND YOU"
+    },
+    {
+     "t": 16.29,
+     "caption": "PRESS IT."
+    }
+   ]
+  },
+  {
+   "t": 16.98,
+   "voice": "The doors close,",
+   "src": [
+    20.94,
+    21.82
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 16.98,
+     "caption": "THE DOORS CLOSE,"
+    }
+   ]
+  },
+  {
+   "t": 17.99,
+   "voice": "the counter starts going down,",
+   "src": [
+    22.18,
+    23.76
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 17.99,
+     "caption": "THE COUNTER"
+    },
+    {
+     "t": 18.53,
+     "caption": "STARTS GOING DOWN,"
+    }
+   ]
+  },
+  {
+   "t": 19.7,
+   "voice": "and on the wall, there's a note in handwriting.",
+   "src": [
+    23.96,
+    26.28
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 19.7,
+     "caption": "AND ON"
+    },
+    {
+     "t": 20.2,
+     "caption": "THE WALL,"
+    },
+    {
+     "t": 20.76,
+     "caption": "THERE'S A NOTE"
+    },
+    {
+     "t": 21.38,
+     "caption": "IN HANDWRITING."
+    }
+   ]
+  },
+  {
+   "t": 22.15,
+   "voice": "Rule one,",
+   "src": [
+    27.08,
+    27.74
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 22.15,
+     "caption": "RULE ONE."
+    }
+   ],
+   "rule": {
+    "n": 1,
+    "text": "NEVER PRESS TWICE"
+   }
+  },
+  {
+   "t": 22.94,
+   "voice": "never press a floor twice.",
+   "src": [
+    28.52,
+    29.92
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 22.94,
+     "caption": "NEVER PRESS"
+    },
+    {
+     "t": 23.44,
+     "caption": "A FLOOR TWICE."
+    }
+   ]
+  },
+  {
+   "t": 24.47,
+   "voice": "Rule two,",
+   "src": [
+    30.8,
+    31.18
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 24.47,
+     "caption": "RULE TWO."
+    }
+   ],
+   "rule": {
+    "n": 2,
+    "text": "DOORS OPEN 10 SECONDS"
+   }
+  },
+  {
+   "t": 24.98,
+   "voice": "the doors stay open for ten seconds.",
+   "src": [
+    31.7,
+    33.74
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 24.98,
+     "caption": "THE DOORS"
+    },
+    {
+     "t": 25.34,
+     "caption": "STAY OPEN"
+    },
+    {
+     "t": 25.94,
+     "caption": "FOR 10 SECONDS."
+    }
+   ]
+  },
+  {
+   "t": 27.15,
+   "voice": "Rule three,",
+   "src": [
+    34.44,
+    34.98
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 27.15,
+     "caption": "RULE THREE."
+    }
+   ],
+   "rule": {
+    "n": 3,
+    "text": "IF BELOW ZERO..."
+   }
+  },
+  {
+   "t": 27.82,
+   "voice": "if the counter goes below zero,",
+   "src": [
+    35.54,
+    37.1
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 27.82,
+     "caption": "IF THE COUNTER"
+    },
+    {
+     "t": 28.34,
+     "caption": "GOES BELOW"
+    },
+    {
+     "t": 29.0,
+     "caption": "ZERO..."
+    }
+   ]
+  },
+  {
+   "t": 29.51,
+   "voice": "and the rest is torn off.",
+   "src": [
+    37.72,
+    39.3
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 29.51,
+     "caption": "AND THE REST"
+    },
+    {
+     "t": 30.01,
+     "caption": "IS TORN OFF."
+    }
+   ]
+  },
+  {
+   "t": 31.22,
+   "voice": "Ding.",
+   "src": [
+    39.84,
+    40.0
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 31.22,
+     "caption": "DING."
+    }
+   ]
+  },
+  {
+   "t": 31.51,
+   "voice": "Floor zero,",
+   "src": [
+    40.88,
+    41.4
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 31.51,
+     "caption": "FLOOR ZERO."
+    }
+   ]
+  },
+  {
+   "t": 32.16,
+   "voice": "a school hallway you've never seen,",
+   "src": [
+    41.94,
+    43.9
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 32.16,
+     "caption": "A SCHOOL HALLWAY"
+    },
+    {
+     "t": 33.1,
+     "caption": "YOU'VE NEVER SEEN."
+    }
+   ]
+  },
+  {
+   "t": 34.25,
+   "voice": "the clock frozen at 2:47,",
+   "src": [
+    44.24,
+    46.18
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 34.25,
+     "caption": "THE CLOCK"
+    },
+    {
+     "t": 34.77,
+     "caption": "FROZEN"
+    },
+    {
+     "t": 35.25,
+     "caption": "AT 2:47."
+    }
+   ]
+  },
+  {
+   "t": 36.87,
+   "voice": "and then the lights go out.",
+   "src": [
+    46.84,
+    48.2
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 36.87,
+     "caption": "AND THEN"
+    },
+    {
+     "t": 37.27,
+     "caption": "THE LIGHTS"
+    },
+    {
+     "t": 37.67,
+     "caption": "GO OUT."
+    }
+   ]
+  },
+  {
+   "t": 38.36,
+   "voice": "One row at a time,",
+   "src": [
+    48.5,
+    49.7
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 38.36,
+     "caption": "ONE ROW"
+    },
+    {
+     "t": 38.94,
+     "caption": "AT A TIME."
+    }
+   ]
+  },
+  {
+   "t": 40.29,
+   "voice": "and the counter now says minus one.",
+   "src": [
+    49.88,
+    52.26
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 40.29,
+     "caption": "AND THE COUNTER"
+    },
+    {
+     "t": 41.11,
+     "caption": "NOW SAYS"
+    },
+    {
+     "t": 41.79,
+     "caption": "MINUS ONE."
+    }
+   ]
+  },
+  {
+   "t": 42.8,
+   "voice": "And at the end of the hallway, two pale eyes are watching you,",
+   "src": [
+    52.7,
+    56.44
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 42.8,
+     "caption": "AND AT"
+    },
+    {
+     "t": 43.12,
+     "caption": "THE END"
+    },
+    {
+     "t": 43.46,
+     "caption": "OF THE HALLWAY,"
+    },
+    {
+     "t": 44.16,
+     "caption": "TWO PALE EYES"
+    },
+    {
+     "t": 45.64,
+     "caption": "ARE WATCHING YOU,"
+    }
+   ]
+  },
+  {
+   "t": 46.67,
+   "voice": "getting closer every time the lights blink.",
+   "src": [
+    56.7,
+    59.0
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 46.67,
+     "caption": "GETTING CLOSER"
+    },
+    {
+     "t": 47.45,
+     "caption": "EVERY TIME"
+    },
+    {
+     "t": 48.23,
+     "caption": "THE LIGHTS BLINK."
+    }
+   ]
+  },
+  {
+   "t": 49.1,
+   "voice": "Ten seconds.",
+   "src": [
+    59.68,
+    60.26
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 49.1,
+     "caption": "10 SECONDS."
+    }
+   ]
+  },
+  {
+   "t": 51.1,
+   "voice": "Five,",
+   "src": [
+    60.82,
+    61.12
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 51.1,
+     "caption": "5."
+    }
+   ]
+  },
+  {
+   "t": 51.53,
+   "voice": "the doors are closing.",
+   "src": [
+    61.56,
+    62.56
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 51.53,
+     "caption": "THE DOORS"
+    },
+    {
+     "t": 52.01,
+     "caption": "ARE CLOSING."
+    }
+   ]
+  },
+  {
+   "t": 52.66,
+   "voice": "So do you stay in the elevator or run for the exit?",
+   "src": [
+    63.2,
+    65.82
+   ],
+   "file": "voice/floor_zero_ep01_adam_v3.mp3",
+   "chunks": [
+    {
+     "t": 52.66,
+     "caption": "SO DO YOU"
+    },
+    {
+     "t": 53.04,
+     "caption": "STAY IN"
+    },
+    {
+     "t": 53.44,
+     "caption": "THE ELEVATOR"
+    },
+    {
+     "t": 53.9,
+     "caption": "OR RUN"
+    },
+    {
+     "t": 54.72,
+     "caption": "FOR THE EXIT?"
+    }
+   ]
+  }
+ ],
+ "edl": [
+  {
+   "t": 0.0,
+   "cam": 0.2,
+   "st": 0.2
+  },
+  {
+   "t": 1.45,
+   "cam": 20.9,
+   "st": 20.9
+  },
+  {
+   "t": 3.03,
+   "cam": 2.4,
+   "st": 2.4
+  },
+  {
+   "t": 4.72,
+   "cam": 5.6,
+   "st": 5.6
+  },
+  {
+   "t": 5.99,
+   "cam": 8.7,
+   "st": 8.7
+  },
+  {
+   "t": 7.0,
+   "cam": 11.9,
+   "st": 11.9
+  },
+  {
+   "t": 7.93,
+   "cam": 15.0,
+   "st": 15.0
+  },
+  {
+   "t": 9.64,
+   "cam": 18.3,
+   "st": 18.3
+  },
+  {
+   "t": 10.77,
+   "cam": 20.4,
+   "st": 19.6,
+   "sc": "LC"
+  },
+  {
+   "t": 12.67,
+   "cam": 24.6,
+   "st": 21.2
+  },
+  {
+   "t": 14.56,
+   "cam": 21.6,
+   "st": 21.0,
+   "fov": 40
+  },
+  {
+   "t": 15.83,
+   "cam": 22.8,
+   "st": 22.5
+  },
+  {
+   "t": 16.98,
+   "cam": 24.6,
+   "st": 24.6
+  },
+  {
+   "t": 17.99,
+   "cam": 26.5,
+   "st": 26.6
+  },
+  {
+   "t": 19.7,
+   "cam": 28.0,
+   "st": 28.4,
+   "fov": 38
+  },
+  {
+   "t": 20.7,
+   "cam": 29.7,
+   "st": 29.7
+  },
+  {
+   "t": 22.15,
+   "cam": 31.8,
+   "st": 31.8
+  },
+  {
+   "t": 22.94,
+   "cam": 32.6,
+   "st": 32.6,
+   "fov": 36
+  },
+  {
+   "t": 24.47,
+   "cam": 34.0,
+   "st": 34.0
+  },
+  {
+   "t": 25.88,
+   "cam": 35.6,
+   "st": 35.6,
+   "fov": 36
+  },
+  {
+   "t": 27.15,
+   "cam": 37.0,
+   "st": 37.0
+  },
+  {
+   "t": 28.52,
+   "cam": 38.2,
+   "st": 38.2,
+   "fov": 38
+  },
+  {
+   "t": 29.51,
+   "cam": 39.3,
+   "st": 39.3
+  },
+  {
+   "t": 30.97,
+   "cam": 42.3,
+   "st": 42.3
+  },
+  {
+   "t": 31.61,
+   "cam": 43.6,
+   "st": 43.6
+  },
+  {
+   "t": 32.36,
+   "cam": 46.6,
+   "st": 46.6
+  },
+  {
+   "t": 33.36,
+   "cam": 52.6,
+   "st": 52.6
+  },
+  {
+   "t": 34.36,
+   "cam": 56.2,
+   "st": 56.2
+  },
+  {
+   "t": 36.22,
+   "cam": 58.6,
+   "st": 58.6
+  },
+  {
+   "t": 36.87,
+   "cam": 60.0,
+   "st": 60.0
+  },
+  {
+   "t": 40.29,
+   "cam": 63.1,
+   "st": 62.5
+  },
+  {
+   "t": 41.49,
+   "cam": 64.30000000000001,
+   "st": 63.7,
+   "fov": 34
+  },
+  {
+   "t": 42.8,
+   "cam": 66.6,
+   "st": 66.6
+  },
+  {
+   "t": 44.6,
+   "cam": 80.5,
+   "st": 72.2
+  },
+  {
+   "t": 46.67,
+   "cam": 70.6,
+   "st": 73.0
+  },
+  {
+   "t": 47.92,
+   "cam": 84.7,
+   "st": 83.67
+  },
+  {
+   "t": 49.1,
+   "cam": 75.6,
+   "st": 75.6
+  },
+  {
+   "t": 49.9,
+   "cam": 80.5,
+   "st": 82.3
+  },
+  {
+   "t": 50.5,
+   "cam": 82.7,
+   "st": 82.7
+  },
+  {
+   "t": 50.9,
+   "cam": 87.3,
+   "st": 87.3
+  },
+  {
+   "t": 51.53,
+   "cam": 85.9,
+   "st": 85.9
+  },
+  {
+   "t": 52.66,
+   "cam": 88.7,
+   "st": 88.7
+  },
+  {
+   "t": 53.44,
+   "cam": 85.9,
+   "st": 88.6
+  },
+  {
+   "t": 54.25,
+   "cam": 82.7,
+   "st": 88.6
+  },
+  {
+   "t": 55.31,
+   "cam": 91.5,
+   "st": 91.5
+  }
+ ],
+ "hud": [
+  [
+   0,
+   "2:47 AM · LOBBY"
+  ],
+  [
+   9.64,
+   "2:48 AM · ELEVATOR"
+  ],
+  [
+   31.61,
+   "2:47 AM · FLOOR 0"
+  ],
+  [
+   41.79,
+   "2:47 AM · FLOOR -1"
+  ]
+ ],
+ "rule_window": [
+  22.15,
+  30.97
+ ],
+ "rule_recall": null,
+ "ticks": [
+  [
+   49.1,
+   10
+  ],
+  [
+   49.5,
+   9
+  ],
+  [
+   49.9,
+   8
+  ],
+  [
+   50.3,
+   7
+  ],
+  [
+   50.7,
+   6
+  ],
+  [
+   51.1,
+   5
+  ],
+  [
+   51.88,
+   4
+  ],
+  [
+   52.33,
+   3
+  ]
+ ],
+ "wide_shot_t": 3.03,
+ "spectacle": {
+  "t": 36.87,
+  "duration": 3.42
+ },
+ "clue": {
+  "t": 33.36,
+  "what": "identical backpack on the hallway floor, tag FLOOR -1, 1 s, never mentioned"
+ },
+ "audio": {
+  "cuts": [
+   1.45,
+   3.03,
+   4.72,
+   5.99,
+   7.0,
+   7.93,
+   9.64,
+   10.77,
+   12.67,
+   14.56,
+   15.83,
+   16.98,
+   17.99,
+   19.7,
+   20.7,
+   22.15,
+   22.94,
+   24.47,
+   25.88,
+   27.15,
+   28.52,
+   29.51,
+   30.97,
+   31.61,
+   32.36,
+   33.36,
+   34.36,
+   36.22,
+   36.87,
+   40.29,
+   41.49,
+   42.8,
+   44.6,
+   46.67,
+   47.92,
+   49.1,
+   49.9,
+   50.5,
+   50.9,
+   51.53,
+   52.66,
+   53.44,
+   54.25,
+   55.31
+  ],
+  "booms": [
+   15.24,
+   31.51,
+   41.79,
+   44.64
+  ],
+  "ding": 31.02,
+  "door_open": [
+   31.71
+  ],
+  "door_shut": [
+   16.98,
+   18.08
+  ],
+  "door_grind": 51.53,
+  "descent": [
+   17.99,
+   30.92
+  ],
+  "counter_blips": [
+   18.79,
+   19.7
+  ],
+  "rustle": 20.7,
+  "tear": 30.41,
+  "near_silence": [
+   36.22,
+   36.87
+  ],
+  "lights_on": 36.87,
+  "silence": [
+   39.64,
+   40.29
+  ],
+  "drop": 40.29,
+  "eyes": 42.8,
+  "blinks": [
+   [
+    46.2,
+    46.4
+   ],
+   [
+    48.65,
+    48.85
+   ]
+  ],
+  "vote": 52.66,
+  "final_hit": 56.93
+ },
+ "vote": {
+  "t": 55.41,
+  "src": [
+   93.36,
+   94.76
+  ],
+  "file": "voice/old/v2/floor_zero_ep01_adam_v2.mp3",
+  "spoken": "So, what would you do?",
+  "caption": "WHAT WOULD YOU DO?",
+  "chunks": [
+   {
+    "t": 55.41,
+    "caption": "SO, WHAT"
+   },
+   {
+    "t": 56.29,
+    "caption": "WOULD YOU DO?"
+   }
+  ],
+  "pills_from": 52.66,
+  "options": [
+   {
+    "n": 1,
+    "verb": "STAY IN",
+    "tag": "the elevator",
+    "anchor": "elevator",
+    "pulls_on": "protection",
+    "next_opens": "Losing EXIT branch first; then the doors shut, counter -1,-2,-3, parking level -3, car running with nobody inside, barrier lifts. New vote: GET IN THE CAR / FOLLOW THE YELLOW LINES."
+   },
+   {
+    "n": 2,
+    "verb": "RUN FOR EXIT",
+    "tag": "the EXIT sign",
+    "anchor": "exit_sign",
+    "pulls_on": "escape",
+    "next_opens": "Losing STAY IN branch first; then you burst into a stairwell where every painted floor number says 0, bulbs die below you. New vote: GO UP / GO DOWN."
+   }
+  ]
+ },
+ "end": 57.88
+}

@@ -1,0 +1,16 @@
+
+App: sample-app   expecting: all planted bugs FOUND
+
+  [OK ] 1 dead button (click test): found
+  [OK ] 2 duplicate button (click test): found
+  [OK ] 3 SQL injection (code scan): found
+  [OK ] 3 SQL injection (confirmed live on login): found
+  [OK ] 4 XSS (code scan): found
+  [OK ] 4 XSS reflected (confirmed live on search): found
+  [OK ] 4 XSS stored (confirmed live on note body): found
+  [OK ] 5 missing access check (user B reads A's note): found
+  [OK ] 6 secret in code (code scan): found
+  [OK ] UI bugs seen at both screen sizes: ['desktop-1440', 'phone-390']
+
+
+RESULT: PASS

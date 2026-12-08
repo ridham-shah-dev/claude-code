@@ -1,0 +1,15 @@
+node_modules/
+**/frames/
+**/voice/*.mp3
+**/voice/*.wav
+**/voice/out/
+**/voice.wav
+**/bed.wav
+**/mix.wav
+**/mix_raw.wav
+**/mix_lim.wav
+**/fonts/*.ttf
+**/covers/drafts/
+**/__pycache__/
+*.log
+.DS_Store

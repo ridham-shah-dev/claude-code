@@ -1,0 +1,27 @@
+name: prove
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  prove:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install -r sample-app-fixed/requirements.txt playwright
+          python -m playwright install --with-deps chromium
+      - name: Skill finds all planted bugs in the sample app
+        run: python tests/prove.py
+      - name: Planted bugs are gone in the fixed app
+        run: python tests/prove.py sample-app-fixed --expect fixed
+      - name: Unit tests of the fixed app
+        run: cd sample-app-fixed && python -m unittest discover

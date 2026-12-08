@@ -1,0 +1,48 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Spec Ad Director banner</title>
+<style>
+@font-face{font-family:Inter;src:url(../fonts/inter-500.woff2) format('woff2');font-weight:500}
+@font-face{font-family:Inter;src:url(../fonts/inter-600.woff2) format('woff2');font-weight:600}
+@font-face{font-family:Inter;src:url(../fonts/inter-700.woff2) format('woff2');font-weight:700}
+:root{--bg:#141416;--card:#232327;--line:#2c2c31;--text:#fff;--sub:#a9a9b2;--blue:#3566F0}
+*{box-sizing:border-box;margin:0}
+html,body{background:var(--bg)}
+body{width:var(--w);height:var(--h);overflow:hidden;font-family:Inter,sans-serif;color:var(--text);position:relative}
+.bg{position:absolute;inset:0;background:
+  radial-gradient(900px 500px at 78% 40%, rgba(53,102,240,.22), transparent 60%),
+  radial-gradient(rgba(255,255,255,.07) 1.4px, transparent 1.6px) 0 0/34px 34px, var(--bg)}
+.ring{position:absolute;border:2px solid rgba(255,255,255,.05);border-radius:50%}
+.left{position:absolute;left:var(--pad);top:50%;transform:translateY(-50%);width:var(--lw)}
+.brand{display:flex;align-items:center;gap:22px;margin-bottom:28px}
+.brand img{width:var(--logo);height:var(--logo)}
+.kicker{font-weight:600;font-size:calc(var(--s)*20px);letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+h1{font-weight:700;font-size:calc(var(--s)*74px);line-height:1.02;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--blue);text-shadow:0 0 28px rgba(53,102,240,.55)}
+p{margin-top:22px;font-weight:500;font-size:calc(var(--s)*26px);line-height:1.35;color:var(--sub);max-width:calc(var(--s)*640px)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.pill{font-weight:600;font-size:calc(var(--s)*17px);padding:9px 16px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:#e7e7ee;display:flex;align-items:center;gap:8px}
+.pill i{width:9px;height:9px;border-radius:50%;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+.frames{position:absolute;right:var(--fr);top:50%;width:var(--fw);height:var(--fh);transform:translateY(-50%)}
+.f{position:absolute;width:var(--cw);aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 0 1px rgba(0,0,0,.4)}
+.f img{width:100%;height:100%;object-fit:cover;display:block}
+.f1{left:0;top:2%;transform:rotate(-5deg)}
+.f2{left:33%;top:29%;transform:rotate(2deg);z-index:2}
+.f3{left:56%;top:57%;transform:rotate(-2deg);z-index:3}
+.tag{position:absolute;left:12px;bottom:10px;font-weight:600;font-size:calc(var(--s)*14px);background:rgba(20,20,22,.8);padding:5px 10px;border-radius:8px;color:#dcdce4}
+</style></head>
+<body>
+<div class="bg"></div>
+<div class="ring" style="width:780px;height:780px;right:-120px;top:-180px"></div>
+<div class="ring" style="width:520px;height:520px;right:220px;bottom:-330px"></div>
+<div class="left">
+  <div class="brand"><img src="../logo.svg" alt=""><div class="kicker">Claude Code skill</div></div>
+  <h1>Spec Ad <em>Director</em></h1>
+  <p>One product name in. A researched, voiced, scored and QA-checked spec ad out.</p>
+  <div class="pills"><span class="pill"><i></i>Real brand research</span><span class="pill">3D or motion design</span><span class="pill">Voice · music · SFX</span><span class="pill">QA'd master</span></div>
+</div>
+<div class="frames">
+  <div class="f f1"><img src="frame_a.jpg" alt=""><span class="tag">hook</span></div>
+  <div class="f f2"><img src="frame_b.jpg" alt=""><span class="tag">feature</span></div>
+  <div class="f f3"><img src="frame_c.jpg" alt=""><span class="tag">payoff</span></div>
+</div>
+</body></html>

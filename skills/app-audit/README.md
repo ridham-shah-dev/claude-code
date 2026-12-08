@@ -66,7 +66,7 @@ You need [Claude Code](https://claude.com/claude-code) and Python 3.
 
 ```powershell
 git clone https://github.com/ridham-shah-dev/claude-code.git
-cd claude-code\app-audit
+cd claude-code\skills\app-audit
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
@@ -74,7 +74,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 
 ```bash
 git clone https://github.com/ridham-shah-dev/claude-code.git
-cd claude-code/app-audit
+cd claude-code/skills/app-audit
 sh install.sh
 ```
 

@@ -1,0 +1,788 @@
+{
+ "integrated_LUFS": -14.0,
+ "true_peak_dBTP": -1.42,
+ "voice_LUFS": -14.34,
+ "music_LUFS_under_voice": -31.09,
+ "mono_compatible": true,
+ "sfx_cues": 194,
+ "sample_rate": 48000,
+ "duration_s": 30.0,
+ "cues": [
+  [
+   0.5,
+   "morph land"
+  ],
+  [
+   2.41,
+   "morph land"
+  ],
+  [
+   3.12,
+   "morph land"
+  ],
+  [
+   4.32,
+   "morph land"
+  ],
+  [
+   4.76,
+   "morph land"
+  ],
+  [
+   5.04,
+   "morph land"
+  ],
+  [
+   5.54,
+   "morph land"
+  ],
+  [
+   8.07,
+   "morph land"
+  ],
+  [
+   10.36,
+   "morph land"
+  ],
+  [
+   11.81,
+   "morph land"
+  ],
+  [
+   13.71,
+   "morph land"
+  ],
+  [
+   16.17,
+   "morph land"
+  ],
+  [
+   17.78,
+   "morph land"
+  ],
+  [
+   19.95,
+   "morph land"
+  ],
+  [
+   24.25,
+   "morph land"
+  ],
+  [
+   24.8,
+   "morph land"
+  ],
+  [
+   29.88,
+   "morph land"
+  ],
+  [
+   2.07,
+   "morph travel"
+  ],
+  [
+   2.4,
+   "morph travel"
+  ],
+  [
+   4.02,
+   "morph travel"
+  ],
+  [
+   7.67,
+   "morph travel"
+  ],
+  [
+   11.43,
+   "morph travel"
+  ],
+  [
+   13.33,
+   "morph travel"
+  ],
+  [
+   15.83,
+   "morph travel"
+  ],
+  [
+   17.38,
+   "morph travel"
+  ],
+  [
+   23.89,
+   "morph travel"
+  ],
+  [
+   24.28,
+   "morph travel"
+  ],
+  [
+   29.36,
+   "morph travel"
+  ],
+  [
+   9.98,
+   "whip 1"
+  ],
+  [
+   19.85,
+   "whip 2"
+  ],
+  [
+   20.65,
+   "folder slam"
+  ],
+  [
+   9.92,
+   "shockwave"
+  ],
+  [
+   0.2,
+   "flip tick"
+  ],
+  [
+   0.25,
+   "flip tick"
+  ],
+  [
+   0.3,
+   "flip tick"
+  ],
+  [
+   0.35,
+   "flip tick"
+  ],
+  [
+   0.4,
+   "flip tick"
+  ],
+  [
+   0.45,
+   "flip tick"
+  ],
+  [
+   0.82,
+   "type"
+  ],
+  [
+   1.22,
+   "type"
+  ],
+  [
+   3.12,
+   "box glint"
+  ],
+  [
+   3.31,
+   "send dot"
+  ],
+  [
+   3.7,
+   "hop"
+  ],
+  [
+   3.94,
+   "hop"
+  ],
+  [
+   4.12,
+   "tab pill"
+  ],
+  [
+   4.142,
+   "tab pill"
+  ],
+  [
+   4.164,
+   "tab pill"
+  ],
+  [
+   4.186,
+   "tab pill"
+  ],
+  [
+   4.208,
+   "tab pill"
+  ],
+  [
+   4.23,
+   "tab pill"
+  ],
+  [
+   4.252,
+   "tab pill"
+  ],
+  [
+   4.274,
+   "tab pill"
+  ],
+  [
+   4.296,
+   "tab pill"
+  ],
+  [
+   4.318,
+   "tab pill"
+  ],
+  [
+   4.34,
+   "tab pill"
+  ],
+  [
+   4.362,
+   "tab pill"
+  ],
+  [
+   4.384,
+   "tab pill"
+  ],
+  [
+   4.406,
+   "tab pill"
+  ],
+  [
+   4.428,
+   "tab pill"
+  ],
+  [
+   4.45,
+   "tab pill"
+  ],
+  [
+   4.472,
+   "tab pill"
+  ],
+  [
+   4.494,
+   "tab pill"
+  ],
+  [
+   4.516,
+   "tab pill"
+  ],
+  [
+   4.538,
+   "tab pill"
+  ],
+  [
+   4.56,
+   "tab pill"
+  ],
+  [
+   4.582,
+   "tab pill"
+  ],
+  [
+   4.604,
+   "tab pill"
+  ],
+  [
+   4.626,
+   "tab pill"
+  ],
+  [
+   4.648,
+   "tab pill"
+  ],
+  [
+   4.67,
+   "tab pill"
+  ],
+  [
+   4.692,
+   "tab pill"
+  ],
+  [
+   4.714,
+   "tab pill"
+  ],
+  [
+   4.736,
+   "tab pill"
+  ],
+  [
+   4.758,
+   "tab pill"
+  ],
+  [
+   4.78,
+   "tab pill"
+  ],
+  [
+   4.802,
+   "tab pill"
+  ],
+  [
+   4.824,
+   "tab pill"
+  ],
+  [
+   4.846,
+   "tab pill"
+  ],
+  [
+   4.868,
+   "tab pill"
+  ],
+  [
+   4.89,
+   "tab pill"
+  ],
+  [
+   4.912,
+   "tab pill"
+  ],
+  [
+   4.934,
+   "tab pill"
+  ],
+  [
+   4.956,
+   "tab pill"
+  ],
+  [
+   4.978,
+   "tab pill"
+  ],
+  [
+   5.0,
+   "tab pill"
+  ],
+  [
+   5.022,
+   "tab pill"
+  ],
+  [
+   5.044,
+   "tab pill"
+  ],
+  [
+   5.066,
+   "tab pill"
+  ],
+  [
+   5.088,
+   "tab pill"
+  ],
+  [
+   5.11,
+   "tab pill"
+  ],
+  [
+   5.132,
+   "tab pill"
+  ],
+  [
+   4.76,
+   "close marks"
+  ],
+  [
+   4.79,
+   "close marks"
+  ],
+  [
+   4.82,
+   "close marks"
+  ],
+  [
+   4.85,
+   "close marks"
+  ],
+  [
+   4.88,
+   "close marks"
+  ],
+  [
+   4.91,
+   "close marks"
+  ],
+  [
+   4.94,
+   "close marks"
+  ],
+  [
+   4.97,
+   "close marks"
+  ],
+  [
+   5.0,
+   "close marks"
+  ],
+  [
+   5.69,
+   "grid wave"
+  ],
+  [
+   5.74,
+   "grid wave"
+  ],
+  [
+   5.79,
+   "grid wave"
+  ],
+  [
+   5.84,
+   "grid wave"
+  ],
+  [
+   5.89,
+   "grid wave"
+  ],
+  [
+   5.94,
+   "grid wave"
+  ],
+  [
+   5.99,
+   "grid wave"
+  ],
+  [
+   6.04,
+   "grid wave"
+  ],
+  [
+   6.09,
+   "grid wave"
+  ],
+  [
+   6.24,
+   "milestone"
+  ],
+  [
+   6.44,
+   "milestone"
+  ],
+  [
+   6.84,
+   "milestone"
+  ],
+  [
+   6.98,
+   "milestone"
+  ],
+  [
+   7.1,
+   "milestone"
+  ],
+  [
+   7.38,
+   "milestone"
+  ],
+  [
+   8.33,
+   "plus"
+  ],
+  [
+   8.97,
+   "send pop"
+  ],
+  [
+   9.36,
+   "send press"
+  ],
+  [
+   9.36,
+   "send press"
+  ],
+  [
+   9.41,
+   "charge"
+  ],
+  [
+   10.49,
+   "chip"
+  ],
+  [
+   10.4,
+   "globe line"
+  ],
+  [
+   10.46,
+   "globe line"
+  ],
+  [
+   10.52,
+   "globe line"
+  ],
+  [
+   10.58,
+   "globe line"
+  ],
+  [
+   10.64,
+   "globe line"
+  ],
+  [
+   10.7,
+   "globe line"
+  ],
+  [
+   11.2,
+   "pill"
+  ],
+  [
+   11.38,
+   "pill"
+  ],
+  [
+   11.77,
+   "chip"
+  ],
+  [
+   11.88,
+   "sun"
+  ],
+  [
+   12.08,
+   "draw"
+  ],
+  [
+   12.24,
+   "draw"
+  ],
+  [
+   12.62,
+   "fill"
+  ],
+  [
+   13.74,
+   "line writes"
+  ],
+  [
+   13.86,
+   "line writes"
+  ],
+  [
+   13.98,
+   "line writes"
+  ],
+  [
+   14.1,
+   "line writes"
+  ],
+  [
+   14.22,
+   "line writes"
+  ],
+  [
+   14.34,
+   "line writes"
+  ],
+  [
+   14.64,
+   "line writes"
+  ],
+  [
+   14.76,
+   "line writes"
+  ],
+  [
+   14.86,
+   "line writes"
+  ],
+  [
+   15.04,
+   "line writes"
+  ],
+  [
+   14.86,
+   "binder"
+  ],
+  [
+   15.13,
+   "cup"
+  ],
+  [
+   14.48,
+   "chip"
+  ],
+  [
+   17.98,
+   "option"
+  ],
+  [
+   18.28,
+   "option"
+  ],
+  [
+   18.58,
+   "option"
+  ],
+  [
+   18.8,
+   "press"
+  ],
+  [
+   19.0,
+   "check"
+  ],
+  [
+   21.24,
+   "toggle"
+  ],
+  [
+   21.7,
+   "toggle"
+  ],
+  [
+   22.44,
+   "file in"
+  ],
+  [
+   22.82,
+   "file in"
+  ],
+  [
+   23.14,
+   "file in"
+  ],
+  [
+   23.58,
+   "file in"
+  ],
+  [
+   23.78,
+   "file in"
+  ],
+  [
+   20.762,
+   "count tick"
+  ],
+  [
+   20.894,
+   "count tick"
+  ],
+  [
+   21.027,
+   "count tick"
+  ],
+  [
+   21.159,
+   "count tick"
+  ],
+  [
+   21.291,
+   "count tick"
+  ],
+  [
+   21.423,
+   "count tick"
+  ],
+  [
+   21.556,
+   "count tick"
+  ],
+  [
+   21.688,
+   "count tick"
+  ],
+  [
+   21.82,
+   "count tick"
+  ],
+  [
+   21.84,
+   "zero lands"
+  ],
+  [
+   11.67,
+   "counter flip"
+  ],
+  [
+   11.89,
+   "counter flip"
+  ],
+  [
+   13.55,
+   "counter flip"
+  ],
+  [
+   13.77,
+   "counter flip"
+  ],
+  [
+   16.05,
+   "counter flip"
+  ],
+  [
+   16.27,
+   "counter flip"
+  ],
+  [
+   17.58,
+   "counter flip"
+  ],
+  [
+   17.8,
+   "counter flip"
+  ],
+  [
+   24.8,
+   "ring"
+  ],
+  [
+   24.845,
+   "ring"
+  ],
+  [
+   24.89,
+   "ring"
+  ],
+  [
+   24.935,
+   "ring"
+  ],
+  [
+   24.98,
+   "ring"
+  ],
+  [
+   25.025,
+   "ring"
+  ],
+  [
+   24.95,
+   "disc"
+  ],
+  [
+   25.3,
+   "logo reveal"
+  ],
+  [
+   26.02,
+   "tagline"
+  ],
+  [
+   26.26,
+   "tagline"
+  ],
+  [
+   26.75,
+   "orbit dot"
+  ],
+  [
+   27.8,
+   "dot lands"
+  ],
+  [
+   28.0,
+   "signature"
+  ],
+  [
+   28.35,
+   "disclaimer"
+  ],
+  [
+   28.7,
+   "underline"
+  ],
+  [
+   29.35,
+   "loop collapse"
+  ],
+  [
+   29.98,
+   "loop"
+  ]
+ ]
+}

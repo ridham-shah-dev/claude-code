@@ -1,0 +1,8 @@
+{
+  "name": "3d-vote-loop-series-skill",
+  "private": true,
+  "description": "Claude Code skill for vertical 3D vote-loop story shorts, drawn in code with three.js",
+  "dependencies": {
+    "three": "0.160.0"
+  }
+}

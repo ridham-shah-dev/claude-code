@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+body { position:relative; overflow:hidden; }
+.kicker { font-family:'IBM Plex Mono',monospace; font-size:16px; letter-spacing:.2em; color:var(--muted); }
+h2 { font-size:52px; letter-spacing:-.035em; line-height:1.02; margin-top:12px; }
+.note { font-size:15px; color:var(--muted); }
+.card { background:#fff; border:2px solid var(--ink); border-radius:12px; box-shadow:6px 6px 0 var(--ink); overflow:hidden; }
+.lab { font-family:'IBM Plex Mono',monospace; font-weight:600; font-size:13px; letter-spacing:.12em; padding:5px 10px;
+  border-radius:6px; display:inline-block; }
+.bad { background:var(--red); color:#fff; } .good { background:var(--green); color:#fff; }
+
+body { width:1600px; height:900px; }
+.l { position:absolute; left:70px; top:60px; width:800px; }
+table { border-collapse:collapse; width:100%; margin-top:30px; background:#fff; border:2px solid var(--ink); border-radius:12px; overflow:hidden; box-shadow:6px 6px 0 var(--ink); }
+th { text-align:left; font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:.1em; color:var(--muted); padding:12px 14px; border-bottom:2px solid var(--ink); background:var(--paper2); }
+td { padding:12px 14px; border-bottom:1px solid #EEE9DD; font-size:15.5px; vertical-align:top; line-height:1.3; }
+td.m { font-family:'IBM Plex Mono',monospace; font-size:13px; white-space:nowrap; }
+td.fx { font-family:'IBM Plex Mono',monospace; font-weight:600; color:var(--green); }
+.phones { position:absolute; left:926px; top:62px; display:flex; gap:30px; }
+.phone { width:300px; }
+.frame { width:300px; height:680px; border:10px solid var(--ink); border-radius:36px; overflow:hidden; position:relative; background:#fff; }
+.inner { position:absolute; left:0; top:0; width:280px; }
+.inner img { width:280px; display:block; }
+.ov { position:absolute; border:3px solid; border-radius:8px; }
+.ov span { position:absolute; left:calc(100% + 8px); top:50%; transform:translateY(-50%); color:#fff; font-family:'IBM Plex Mono',monospace; font-weight:600; font-size:13px; padding:3px 7px; border-radius:5px; white-space:nowrap; }
+.cap { margin-top:16px; display:flex; justify-content:space-between; align-items:center; }
+.cap b { font-size:18px; }
+.foot { position:absolute; left:70px; bottom:40px; }
+</style></head><body><div class="grain"></div>
+<div class="l">
+  <div class="kicker">STEP 2 · CLICK TEST · REAL OUTPUT</div>
+  <h2>Every button clicked,<br>at 1440px and 390px.</h2>
+  <table><tr><th>SCREEN</th><th>ELEMENT</th><th>RESULT</th><th>SIZE</th><th>FIXED?</th></tr><tr><td class="m">/</td><td>link &quot;Pricing&quot; -&gt; /pricing</td><td>HTTP 404</td><td class="m">1440 + 390</td><td class="fx">yes</td></tr><tr><td class="m">/login</td><td>form POST /login</td><td>no CSRF token field seen</td><td class="m">1440 + 390</td><td class="fx">yes</td></tr><tr><td class="m">/notes</td><td>form POST /notes</td><td>no CSRF token field seen</td><td class="m">1440 + 390</td><td class="fx">yes</td></tr><tr><td class="m">/notes</td><td>button &quot;Export notes&quot;</td><td>NOTHING happens: no navigation, no request, no page change</td><td class="m">1440 + 390</td><td class="fx">yes</td></tr><tr><td class="m">/notes</td><td>buttons &quot;Save&quot; / &quot;Save note&quot;</td><td>DUPLICATE: 2 buttons submit the same form with the same data</td><td class="m">1440 + 390</td><td class="fx">yes</td></tr></table>
+</div>
+<div class="phones">
+  <div class="phone"><div class="frame"><div class="inner"><img src="../examples/before-notes-phone.png"><div class="ov" style="left:6px;top:196px;width:85px;height:33px;border-color:var(--red)"><span style="background:var(--red)">DEAD BUTTON</span></div><div class="ov" style="left:6px;top:326px;width:123px;height:33px;border-color:var(--orange)"><span style="background:var(--orange)">DUPLICATE</span></div></div></div>
+    <div class="cap"><b>Before</b><span class="lab bad">5 UI BUGS</span></div></div>
+  <div class="phone"><div class="frame"><div class="inner"><img src="../examples/after-notes-phone.png"></div></div>
+    <div class="cap"><b>After</b><span class="lab good">0 UI BUGS</span></div></div>
+</div>
+<div class="foot note mono">From examples/before/UI_TABLE.md and examples/after/UI_TABLE.md · NoteBox sample app · phone screenshots at 390px</div>
+</body></html>

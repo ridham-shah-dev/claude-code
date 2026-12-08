@@ -1,0 +1,64 @@
+SEALED · Episode 1 · voice lines
+
+One file per line, saved in the voice/ folder next to episode.json as 01.mp3, 02.mp3 ...
+The number is the order; process_voice.py puts each file at its time.
+- [NORMAL]: the narrator. Low, slow, close.
+- [WHISPER]: paste the [whispers] tag in front of the text in ElevenLabs.
+- 'max' is the room before the next line. Up to 10% over is sped up automatically.
+- Extra silence at the start or end of a file is cut, so don't worry about it.
+
+01.mp3    0.0 s  [NORMAL]  max 2.7 s
+    Your phone screams at 3 AM.
+
+02.mp3    2.8 s  [NORMAL]  max 3.1 s
+    Red alert. A virus escaped a lab.
+
+03.mp3    6.0 s  [NORMAL]  max 3.3 s
+    Stay inside. Do not open your door.
+
+04.mp3    9.4 s  [NORMAL]  max 3.3 s
+    You look outside. The city is burning.
+
+05.mp3   12.8 s  [NORMAL]  max 5.7 s
+    Rule one. Kill every light.
+
+06.mp3   18.6 s  [NORMAL]  max 5.7 s
+    Rule two. Make no noise.
+
+07.mp3   24.4 s  [NORMAL]  max 2.5 s
+    Rule three. Count your food.
+
+08.mp3   27.0 s  [NORMAL]  max 3.9 s
+    One water. Two eggs. One noodle.
+
+09.mp3   31.0 s  [NORMAL]  max 4.5 s
+    The shop is two hundred meters away. It is midnight.
+
+10.mp3   35.6 s  [NORMAL]  max 2.7 s
+    Rule four. Never answer the door.
+
+11.mp3   38.4 s  [WHISPER]  max 5.5 s
+    [whispers] Listen. They run toward noise.
+
+12.mp3   44.0 s  [NORMAL]  max 2.7 s
+    Every streetlight dies. At once.
+
+13.mp3   46.8 s  [WHISPER]  max 3.4 s
+    [whispers] Then... silence.
+
+14.mp3   50.3 s  [WHISPER]  max 2.6 s
+    [whispers] A knock. Soft. Slow.
+
+15.mp3   53.0 s  [WHISPER]  max 4.1 s  voice: MIA
+    [whispers] It's me. Please. I'm not infected.
+
+16.mp3   57.2 s  [NORMAL]  max 5.1 s
+    She knows your name.
+
+17.mp3   62.4 s  [NORMAL]  max 6.4 s
+    Open the door. Fire escape. Or the roof. You decide.
+
+17 files. Then run:
+  python3 ~/.claude/skills/vote-loop-series/scripts/process_voice.py series/ep01
+  python3 ~/.claude/skills/vote-loop-series/scripts/make_bed.py series/ep01/episode.json
+  python3 ~/.claude/skills/vote-loop-series/scripts/render.py series/ep01 --audio-only

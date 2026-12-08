@@ -1,0 +1,35 @@
+<!doctype html>
+<!-- Banner source (1280x640). Render: open in Chromium at 1280x640 and screenshot, or see assets/src/README.md -->
+<html><head><meta charset="utf-8"><style>
+@font-face { font-family: 'Anton'; src: url('../../examples/floor-zero-part1/fonts/Anton-Regular.ttf'); }
+* { box-sizing: border-box; margin: 0; }
+body { width: 1280px; height: 640px; overflow: hidden; background: radial-gradient(ellipse at 28% 40%, #12201b 0%, #07090b 62%); font-family: 'Liberation Sans', Arial, sans-serif; color: #f2f5f7; position: relative; }
+.grain { position: absolute; inset: 0; background-image: repeating-linear-gradient(0deg, rgba(255,255,255,.015) 0 1px, transparent 1px 3px); }
+.left { position: absolute; left: 64px; top: 70px; width: 600px; }
+.logo { width: 92px; height: 92px; }
+h1 { font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 82px; line-height: .98; letter-spacing: 1px; margin-top: 22px; text-shadow: -3px 0 rgba(255,40,60,.55), 3px 0 rgba(60,255,170,.5); }
+h1 span { color: #7dffb5; }
+p.tag { font-size: 22px; line-height: 1.38; color: #c9d3d0; margin-top: 18px; max-width: 540px; }
+.chips { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 10px; }
+.chip { font-size: 15px; font-weight: 700; padding: 7px 13px; border-radius: 999px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); }
+.chip b { color: #7dffb5; }
+.phones { position: absolute; right: 46px; top: 46px; width: 560px; height: 560px; }
+.ph { position: absolute; width: 176px; height: 313px; border-radius: 22px; overflow: hidden; border: 3px solid #1c2522; box-shadow: 0 24px 60px rgba(0,0,0,.7), 0 0 0 1px rgba(125,255,181,.12); }
+.ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.p1 { left: 0; top: 150px; transform: rotate(-6deg); }
+.p2 { left: 190px; top: 38px; transform: rotate(0deg); width: 196px; height: 349px; z-index: 2; }
+.p3 { left: 392px; top: 150px; transform: rotate(6deg); }
+.lab { position: absolute; left: 50%; bottom: -36px; transform: translateX(-50%); font-size: 13px; color: #9aa7a3; white-space: nowrap; }
+</style></head><body><div class="grain"></div>
+<div class="left">
+  <img class="logo" src="../logo.png">
+  <h1>3D VOTE LOOP<br>SERIES <span>SKILL</span></h1>
+  <p class="tag">A Claude Code skill that writes, renders and mixes vertical 3D story shorts. Every part ends on a vote, and your audience decides what happens next.</p>
+  <div class="chips"><span class="chip"><b>three.js</b> drawn in code</span><span class="chip"><b>50-60 s</b> 9:16 episodes</span><span class="chip"><b>intense</b> sound built in code</span><span class="chip"><b>vote</b> pills in the scene</span></div>
+</div>
+<div class="phones">
+  <div class="ph p1"><img src="../../skill/vote-loop-series/references/reference-episode/01_hook_0.5s.jpg"></div>
+  <div class="ph p2"><img src="../../skill/vote-loop-series/references/reference-episode/03_spectacle_lights_out_38.4s.jpg"></div>
+  <div class="ph p3"><img src="../../skill/vote-loop-series/references/reference-episode/04_vote_pills_54.6s.jpg"></div>
+</div>
+</body></html>

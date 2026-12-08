@@ -1,0 +1,13 @@
+# render and build outputs
+/frames/
+/renders/
+/deliver/
+*.wav
+!examples/**/*.wav
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+# never commit secrets
+.env
+*.key

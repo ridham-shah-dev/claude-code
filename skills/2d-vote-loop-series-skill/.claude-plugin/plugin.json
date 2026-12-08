@@ -1,0 +1,8 @@
+{
+  "name": "vote-loop-series",
+  "description": "2D Vote Loop Series Skill: make vertical story episodes that end on a viewer vote. Every frame is drawn in code (2D canvas, or three.js 3D) and rendered with ffmpeg.",
+  "version": "1.0.0",
+  "author": { "name": "YOUR-GITHUB-USERNAME" },
+  "license": "CC-BY-NC-4.0",
+  "keywords": ["video", "shorts", "storytelling", "canvas", "ffmpeg", "vote", "series"]
+}
