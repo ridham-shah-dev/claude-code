@@ -1,0 +1,20 @@
+Paste these into the GitHub website (repo page > gear next to About).
+
+Description (one line):
+Six ready-made skills for Claude Code with one installer for PowerShell and sh: app-audit, 10k-websites, premium-3d-spec-ad, vote-loop-series (2D and 3D), 3d-animator.
+
+Website: (leave empty)
+
+Topics:
+claude-code
+claude-code-skills
+agent-skills
+skills
+security-audit
+threejs
+ffmpeg
+video-generation
+powershell
+
+Social preview:
+Settings > General > Social preview > Upload  assets/social-preview.png  (1280x640)
