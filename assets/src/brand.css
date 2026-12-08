@@ -1,0 +1,18 @@
+@font-face { font-family:'Space Grotesk'; src:url('fonts/SpaceGrotesk.ttf'); font-weight:300 700; }
+@font-face { font-family:'Plex Mono'; src:url('fonts/PlexMono500.ttf'); font-weight:500; }
+:root { --bg:#F2F5F9; --panel:#FFFFFF; --line:#D5DCE6; --ink:#0B1220; --muted:#55627A; --accent:#FF5B24; --term:#0B1220; --termink:#E6EDF5; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { position:relative; overflow:hidden; background:var(--bg); color:var(--ink); font-family:'Space Grotesk',sans-serif; font-synthesis:none; }
+body::before { content:''; position:absolute; inset:0;
+  background-image:radial-gradient(rgba(11,18,32,.09) 1.5px, transparent 1.5px); background-size:28px 28px; }
+.mono { font-family:'Plex Mono',monospace; font-weight:500; }
+h1 { font-weight:700; letter-spacing:-.04em; }
+.hl { color:var(--accent); }
+.chip { border:2px solid var(--ink); background:var(--panel); border-radius:999px; padding:9px 17px; font-size:19px; font-weight:600; white-space:nowrap; }
+.term { position:absolute; background:var(--term); color:var(--termink); border-radius:18px; box-shadow:0 22px 50px rgba(11,18,32,.28); overflow:hidden; }
+.term .bar { display:flex; gap:9px; align-items:center; padding:15px 22px; border-bottom:1px solid #243049; color:#8FA0BC; font-size:15px; }
+.term .bar i { width:12px; height:12px; border-radius:50%; background:#33415C; display:inline-block; }
+.term pre { font-family:'Plex Mono',monospace; font-weight:500; white-space:pre; }
+.term .p { color:var(--accent); }
+.term .d { color:#8FA0BC; }
+.term .ok { color:#6FE3A0; }

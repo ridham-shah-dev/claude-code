@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="brand.css"><style>
+body { width:1600px; height:900px; }
+.kick { position:absolute; left:80px; top:60px; font-size:20px; letter-spacing:.2em; color:var(--muted); }
+h2 { position:absolute; left:80px; top:96px; font-size:60px; letter-spacing:-.035em; line-height:1.05; }
+.term { top:250px; height:600px; }
+.term pre { font-size:16px; line-height:1.55; padding:20px 26px; }
+.a { left:80px; width:830px; } .b { left:940px; width:580px; }
+</style></head><body>
+<div class="kick mono">REAL OUTPUT · INSTALLER AND TESTS</div>
+<h2>List it. Install it.<br>The tests say it worked.</h2>
+<div class="term a"><div class="bar"><i></i><i></i><i></i><span class="mono" style="margin-left:10px">sh install.sh</span></div>
+<pre><span class="d">Skills in this repo:</span>
+  app-audit            -&gt; app-audit
+  10k-websites         -&gt; 10k-websites
+  premium-3d-spec-ad   -&gt; premium-3d-spec-ad
+  vote-loop-3d         -&gt; vote-loop-series
+  vote-loop-2d         -&gt; vote-loop-series   (same install name as vote-loop-3d)
+  3d-animator          -&gt; 3d-animator
+
+<span class="d">Install one:  sh install.sh app-audit</span>
+<span class="d">Install all:  sh install.sh all</span>
+
+<span class="p">$</span> sh install.sh app-audit 3d-animator
+<span class="ok">Installed app-audit -&gt; ~/.claude/skills/app-audit</span>
+<span class="ok">Installed 3d-animator -&gt; ~/.claude/skills/3d-animator</span>
+<span class="d">Restart your coding session so it picks up the new skills.</span></pre></div>
+<div class="term b"><div class="bar"><i></i><i></i><i></i><span class="mono" style="margin-left:10px">python -m unittest discover -s tests -v</span></div>
+<pre><span class="ok">PowerShellInstaller.test_install_all ... ok</span>
+<span class="ok">ShellInstaller.test_install_all ... ok</span>
+<span class="ok">ShellInstaller.test_unknown_name_fails ... ok</span>
+<span class="ok">test_each_skill_has_name_and_description ... ok</span>
+<span class="ok">test_every_skill_is_in_readme ... ok</span>
+<span class="ok">test_readme_images_and_links_exist ... ok</span>
+<span class="ok">test_six_skills_listed ... ok</span>
+<span class="ok">test_skill_name_matches_install_name ... ok</span>
+
+----------------------------------------------------
+Ran 8 tests in 3.723s
+
+<span class="ok">OK</span></pre></div>
+</body></html>

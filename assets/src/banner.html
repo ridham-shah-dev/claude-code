@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="brand.css">
+<style>
+body { width:1600px; height:560px; }
+.left { position:absolute; left:80px; top:52px; width:790px; }
+.brand { display:flex; align-items:center; gap:18px; }
+.brand img { width:76px; height:76px; }
+.brand span { font-size:30px; }
+h1 { font-size:88px; line-height:1.04; margin-top:34px; }
+.sub { font-size:27px; line-height:1.4; color:var(--muted); margin-top:22px; width:720px; }
+.chips { display:flex; gap:12px; margin-top:30px; }
+.term { left:910px; top:56px; width:610px; height:448px; }
+.term pre { font-size:21px; line-height:1.55; padding:22px 26px; }
+</style></head><body>
+<div class="left">
+  <div class="brand"><img src="logo.svg" alt=""><span class="mono">claude-code / skills</span></div>
+  <h1>Install a skill.<br><span class="hl">Ship</span> the work.</h1>
+  <p class="sub">Six skills. One installer for PowerShell and sh.</p>
+  <div class="chips"><span class="chip">6 skills</span><span class="chip">one installer</span><span class="chip">PowerShell + sh</span></div>
+</div>
+<div class="term">
+  <div class="bar"><i></i><i></i><i></i><span class="mono" style="margin-left:10px">sh install.sh</span></div>
+  <pre id="t"></pre>
+</div>
+<script>
+const rows=[
+ ["app-audit","app-audit"],["10k-websites","10k-websites"],["premium-3d-spec-ad","premium-3d-spec-ad"],
+ ["vote-loop-3d","vote-loop-series"],["vote-loop-2d","vote-loop-series"],["3d-animator","3d-animator"]];
+let s='<span class="d">Skills in this repo:</span>\n';
+for(const [a,b] of rows) s+='  '+a.padEnd(19)+' <span class="p">-></span> '+b+'\n';
+s+='\n<span class="d">Install one:</span>  sh install.sh app-audit\n<span class="d">Install all:</span>  sh install.sh all';
+document.getElementById('t').innerHTML=s;
+</script>
+</body></html>

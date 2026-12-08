@@ -1,0 +1,10 @@
+Skills in this repo:
+  app-audit            -> app-audit
+  10k-websites         -> 10k-websites
+  premium-3d-spec-ad   -> premium-3d-spec-ad
+  vote-loop-3d         -> vote-loop-series
+  vote-loop-2d         -> vote-loop-series   (same install name as vote-loop-3d)
+  3d-animator          -> 3d-animator
+
+Install one:  sh install.sh app-audit
+Install all:  sh install.sh all

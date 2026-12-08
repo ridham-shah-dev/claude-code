@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="claude-code skills logo">
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#0B1220" stroke="#33415C" stroke-width="8"/>
+  <g fill="#F2F5F9">
+    <rect x="96" y="150" width="96" height="96" rx="24"/>
+    <rect x="208" y="150" width="96" height="96" rx="24"/>
+    <rect x="96" y="266" width="96" height="96" rx="24"/>
+    <rect x="208" y="266" width="96" height="96" rx="24"/>
+    <rect x="320" y="266" width="96" height="96" rx="24"/>
+  </g>
+  <rect x="320" y="150" width="96" height="96" rx="24" fill="#FF5B24"/>
+</svg>

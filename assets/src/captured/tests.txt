@@ -1,0 +1,13 @@
+test_install_all (test_repo.PowerShellInstaller.test_install_all) ... ok
+test_install_all (test_repo.ShellInstaller.test_install_all) ... ok
+test_unknown_name_fails (test_repo.ShellInstaller.test_unknown_name_fails) ... ok
+test_each_skill_has_name_and_description (test_repo.SkillFiles.test_each_skill_has_name_and_description) ... ok
+test_every_skill_is_in_readme (test_repo.SkillFiles.test_every_skill_is_in_readme) ... ok
+test_readme_images_and_links_exist (test_repo.SkillFiles.test_readme_images_and_links_exist) ... ok
+test_six_skills_listed (test_repo.SkillFiles.test_six_skills_listed) ... ok
+test_skill_name_matches_install_name (test_repo.SkillFiles.test_skill_name_matches_install_name) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 3.723s
+
+OK

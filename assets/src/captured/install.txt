@@ -1,0 +1,3 @@
+Installed app-audit -> ~/.claude/skills/app-audit
+Installed 3d-animator -> ~/.claude/skills/3d-animator
+Restart your coding session so it picks up the new skills.
